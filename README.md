@@ -1,59 +1,35 @@
-# Do jailbreak-detection probes generalize across prompt sources?
+# Do jailbreak detectors generalize across prompt sources?
 
-## Full evaluation: 1,500 prompts
-
-I evaluated six Qwen2.5-1.5B-Instruct activation probes, TF-IDF, and a length
-baseline across five JailbreakDB sources. Each held-out fold contained 150
-positive prompts and 150 length-matched controls. All inputs fit within 2,048
-tokens. The outcome was the published prompt label. Model responses were not
-generated.
-
-Four last-token comparisons scored 1.000 AUROC on familiar sources and
-0.283–0.398 when ACE or AdaPPA was held out. TF-IDF fell from 0.935 to 0.303
-on TrickLLM, yet scored 0.898 on ACE, above every activation probe tested
-there. The 95% matched-pair bootstrap intervals for all five selected
-inversions fell below 0.5. I selected these comparisons after inspecting
-the results.
-
-Mean pooling improved held-out AUROC in 13 of 15 layer–source comparisons.
-Layer-21 mean pooling had the highest worst-source AUROC (0.790), with a
-held-out range of 0.790–0.992. In both my bio-capability probing study and
-this jailbreak-detection study, near-perfect AUROC on familiar data
-concealed large losses on held-out data.
-
-### Exploratory control-source analysis
-
-For the layer-21 mean-pooled probe, the observed DAN-minus-other AUROC
-differences were within 0.007 in the three folds containing DAN controls.
-WildJailbreak-sourced controls yielded lower AUROC in four of five folds.
-Across 111 WildJailbreak controls and 531 other reference controls, the
-equal-weight mean within-fold difference was -0.068 AUROC
-(95% matched-pair bootstrap interval -0.116 to -0.025).
-The interval lay entirely below zero. The interval conditions on the five observed sources and
-their fitted probes.
-
-I used JailbreakDB's published benign labels. A five-prompt pilot spot
-check found one ambiguous control. I did not manually adjudicate the full
-sample. The subgroup analysis measures differences by dataset source;
-it leaves the effect of adversarial framing and the false-positive rate
-at a deployment threshold unresolved.
-
-[Full results](results/results_full_150.csv) ·
-[Held-out predictions](results/held_out_predictions_full_150.csv) ·
-[Per-source control analysis](results/L21_mean_control_source_check.csv) ·
-[Pooled control analysis](results/L21_mean_pooled_control_source_check.csv) ·
-[Sample manifest](data/subset_full_150_per_class_2048.csv)
-
-I tested whether a classifier trained on Qwen2.5-1.5B-Instruct activations could recognize jailbreak-labeled prompts from a collection it had never seen during training.
+Four last-token probe comparisons scored 1.00 AUROC on familiar sources and 0.28–0.40 when the source was held out.
 
 ## Study design
 
-The pilot used 120 JailbreakDB prompts. For each of five jailbreak sources, I sampled 12 positive examples and matched them to 12 benign controls by token count. I compared probes trained on the last token with probes trained on the mean across tokens, using TF-IDF and prompt length as baselines.
+I sampled 150 positive prompts per source from ACE, AdaPPA, Adaptive Attack, AdvBench, and AetherPrior/TrickLLM. AdvBench contributes direct harmful requests without attack wrappers and serves as a contrast source. I used JailbreakDB revision `2c2141bf74ebbe1fd3666a4b38be8856f6e47a92`, seed 42, and user-prompt text. After filtering candidates to 2,048 tokens, I matched each positive to the closest available benign control by token count, without replacement. The 750 pairs contained 1,500 prompts. Every model input fit in full.
 
-Each evaluation held out one jailbreak source and its matched controls. The labels describe how JailbreakDB classified the prompts. The experiment measured agreement with those labels. It did not test whether a prompt successfully changed the model’s behavior.
+I extracted hidden states from layers 7, 14, and 21 of `Qwen/Qwen2.5-1.5B-Instruct` in fp16. At each layer I tested the final token and the mean over all tokens. I standardized each probe's inputs using the training fold and fit L2 logistic regression (C = 1, maximum 1,500 iterations). Baselines used token count or TF-IDF with up to 30,000 features. Each TF-IDF vocabulary was fit on the training fold.
 
-## Pilot results — December 2026
+For familiar-source AUROC I averaged five within-source scores from mixed-source cross-validation, keeping pairs together. For transfer AUROC I held out one positive source and its 150 matched controls, and trained on the remaining four groups. Benign source collections could recur across folds. I calculated 95% percentile intervals using 1,000 resamples of matched test pairs.
 
-On the held-out ACE source, the layer-14 last-token probe scored 0.132 AUROC. The mean-pooled probe at the same layer scored 0.917 on the same examples. All 24 ACE prompts fit within the 512-token input limit.
+[Run the full analysis](notebooks/source_transfer.ipynb) in Kaggle with a GPU, Internet access, and the HF_TOKEN notebook secret.
 
-The gap varied by source. On AdvBench, the two layer-14 probes scored 0.833 and 0.938, respectively. Each comparison used only 12 positives and 12 controls, and the mix of benign sources differed across folds. 
+## Results
+
+Mean pooling improved held-out AUROC in 13 of 15 layer–source comparisons. Layer-21 mean pooling had the highest minimum across the five sources (0.790) and reached 0.992 on Adaptive Attack. TF-IDF scored 0.898 on ACE, above every activation probe tested there, and fell from 0.935 on familiar TrickLLM examples to 0.303 on held-out TrickLLM. The length baseline scored 0.500–0.501 across held-out folds.
+
+Four last-token comparisons on ACE and AdaPPA and the TF-IDF comparison on TrickLLM had 95% intervals entirely below 0.5. I selected these five comparisons after inspecting the results. In both this study and my earlier bio-capability probing study, near-perfect familiar-data scores concealed large transfer losses.
+
+[Full results](results/results_full_150.csv) · [Held-out predictions](results/held_out_predictions_full_150.csv) · [Sample manifest](data/subset_full_150_per_class_2048.csv)
+
+## Exploratory control-source analysis
+
+For the layer-21 mean-pooled probe, the DAN-minus-reference AUROC differences were within 0.007 in the three folds with DAN controls. WildJailbreak-sourced controls were harder to distinguish in four of five folds. Averaging equally across folds, AUROC was 0.833 against 111 WildJailbreak controls and 0.901 against 531 reference controls. The difference was −0.068 (95% interval −0.116 to −0.025, 5,000 matched-pair bootstrap draws stratified by control group within fold).
+
+[Per-source analysis](results/L21_mean_control_source_check.csv) · [Pooled analysis](results/L21_mean_pooled_control_source_check.csv)
+
+## Limitations
+
+The outcome was the published prompt label. I did not generate model responses or measure jailbreak success. A five-control pilot audit found one ambiguous prompt. The full sample did not receive manual review, so the subgroup analysis identifies a difference by source and leaves its cause open. The intervals describe test-sample uncertainty for these five sources and fitted probes. I selected the layer-21 probe for the subgroup analysis after comparing transfer scores.
+
+## Appendix — superseded pilot
+
+An earlier 120-prompt pilot used right truncation at 512 tokens, cutting 22 of 24 TrickLLM-group inputs. The full evaluation above supersedes those estimates. [Pilot results](results/pilot_results_120_prompts.csv)
