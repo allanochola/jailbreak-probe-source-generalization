@@ -1,0 +1,2 @@
+method,estimand,n_folds,n_positive,n_wild,n_other,wild_auc,other_auc,delta,ci_low,ci_high,bootstrap_draws,seed
+L21_mean,equal-weight mean of within-fold WildJailbreak minus other AUROC,5,750,111,531,0.8330591452991453,0.9010903333590257,-0.06803118805988036,-0.11597141825131078,-0.02521505528892882,5000,42
