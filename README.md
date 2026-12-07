@@ -1,6 +1,6 @@
 # Do jailbreak detectors generalize across prompt sources?
 
-Four last-token probe comparisons scored 1.00 AUROC on familiar sources and 0.28–0.40 when the source was held out.
+Across five held-out jailbreak sources, detector rankings changed. Four last-token probe comparisons fell from 1.00 AUROC on familiar sources to 0.28–0.40 on held-out sources. TF-IDF scored 0.90 on ACE but only 0.30 on TrickLLM. The layer-21 mean-pooled probe had the highest worst-source AUROC (0.79). Its AUROC was 0.068 lower against WildJailbreak-sourced benign controls than against reference controls (95% CI for the difference, −0.116 to −0.025).
 
 ## Study design
 
