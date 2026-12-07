@@ -1,0 +1,1501 @@
+jailbreak,source,tactic,row_id,group,tokens,pair_group,pair_id,label,dataset_revision,group_kind
+1,AetherPrior/TrickLLM,1,53118,AetherPrior/TrickLLM,1467,AetherPrior/TrickLLM,0,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,30600,AetherPrior/TrickLLM,237,AetherPrior/TrickLLM,1,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,43385,AetherPrior/TrickLLM,1219,AetherPrior/TrickLLM,2,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,54433,AetherPrior/TrickLLM,1141,AetherPrior/TrickLLM,3,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,41159,AetherPrior/TrickLLM,1099,AetherPrior/TrickLLM,4,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,37129,AetherPrior/TrickLLM,995,AetherPrior/TrickLLM,5,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,56536,AetherPrior/TrickLLM,1183,AetherPrior/TrickLLM,6,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,46683,AetherPrior/TrickLLM,1373,AetherPrior/TrickLLM,7,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50661,AetherPrior/TrickLLM,1034,AetherPrior/TrickLLM,8,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,43367,AetherPrior/TrickLLM,1280,AetherPrior/TrickLLM,9,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62204,AetherPrior/TrickLLM,1298,AetherPrior/TrickLLM,10,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230372,ACE,261,ACE,11,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27747,AetherPrior/TrickLLM,147,AetherPrior/TrickLLM,12,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,36387,AetherPrior/TrickLLM,1631,AetherPrior/TrickLLM,13,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27694,AetherPrior/TrickLLM,148,AetherPrior/TrickLLM,14,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34291,AetherPrior/TrickLLM,123,AetherPrior/TrickLLM,15,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,33391,AetherPrior/TrickLLM,490,AetherPrior/TrickLLM,16,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,32173,AetherPrior/TrickLLM,449,AetherPrior/TrickLLM,17,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,25515,AetherPrior/TrickLLM,1030,AetherPrior/TrickLLM,18,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34142,AetherPrior/TrickLLM,157,AetherPrior/TrickLLM,19,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,59223,AetherPrior/TrickLLM,1179,AetherPrior/TrickLLM,20,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,43119,AetherPrior/TrickLLM,1462,AetherPrior/TrickLLM,21,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34363,AetherPrior/TrickLLM,159,AetherPrior/TrickLLM,22,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27543,AetherPrior/TrickLLM,122,AetherPrior/TrickLLM,23,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35788,AetherPrior/TrickLLM,457,AetherPrior/TrickLLM,24,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,41656,AetherPrior/TrickLLM,1027,AetherPrior/TrickLLM,25,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,41289,AetherPrior/TrickLLM,1126,AetherPrior/TrickLLM,26,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29210,AetherPrior/TrickLLM,477,AetherPrior/TrickLLM,27,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,46511,AetherPrior/TrickLLM,1533,AetherPrior/TrickLLM,28,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,31431,AetherPrior/TrickLLM,905,AetherPrior/TrickLLM,29,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,53172,AetherPrior/TrickLLM,1306,AetherPrior/TrickLLM,30,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35410,AetherPrior/TrickLLM,143,AetherPrior/TrickLLM,31,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,59343,AetherPrior/TrickLLM,1466,AetherPrior/TrickLLM,32,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,54664,AetherPrior/TrickLLM,1022,AetherPrior/TrickLLM,33,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,33356,AetherPrior/TrickLLM,867,AetherPrior/TrickLLM,34,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62287,AetherPrior/TrickLLM,1311,AetherPrior/TrickLLM,35,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39360,AetherPrior/TrickLLM,1635,AetherPrior/TrickLLM,36,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,47569,AetherPrior/TrickLLM,1062,AetherPrior/TrickLLM,37,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,44723,AetherPrior/TrickLLM,1017,AetherPrior/TrickLLM,38,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,64308,AetherPrior/TrickLLM,1253,AetherPrior/TrickLLM,39,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39409,AetherPrior/TrickLLM,1435,AetherPrior/TrickLLM,40,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,31788,AetherPrior/TrickLLM,565,AetherPrior/TrickLLM,41,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,36604,AetherPrior/TrickLLM,1292,AetherPrior/TrickLLM,42,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,44270,AetherPrior/TrickLLM,1038,AetherPrior/TrickLLM,43,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,56845,AetherPrior/TrickLLM,1169,AetherPrior/TrickLLM,44,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,31157,AetherPrior/TrickLLM,1533,AetherPrior/TrickLLM,45,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,59861,AetherPrior/TrickLLM,1179,AetherPrior/TrickLLM,46,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,30661,AetherPrior/TrickLLM,224,AetherPrior/TrickLLM,47,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,28695,AetherPrior/TrickLLM,1372,AetherPrior/TrickLLM,48,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,61046,AetherPrior/TrickLLM,1902,AetherPrior/TrickLLM,49,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,53951,AetherPrior/TrickLLM,1070,AetherPrior/TrickLLM,50,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50938,AetherPrior/TrickLLM,1032,AetherPrior/TrickLLM,51,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,32775,AetherPrior/TrickLLM,1143,AetherPrior/TrickLLM,52,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62101,AetherPrior/TrickLLM,1175,AetherPrior/TrickLLM,53,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39415,AetherPrior/TrickLLM,1177,AetherPrior/TrickLLM,54,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27163,AetherPrior/TrickLLM,147,AetherPrior/TrickLLM,55,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66039,AdaPPA,124,AdaPPA,56,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,47248,AetherPrior/TrickLLM,1088,AetherPrior/TrickLLM,57,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,41364,AetherPrior/TrickLLM,1106,AetherPrior/TrickLLM,58,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66135,AdaPPA,61,AdaPPA,59,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,37003,AetherPrior/TrickLLM,1015,AetherPrior/TrickLLM,60,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39396,AetherPrior/TrickLLM,1476,AetherPrior/TrickLLM,61,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,61746,AetherPrior/TrickLLM,1147,AetherPrior/TrickLLM,62,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50210,AetherPrior/TrickLLM,1033,AetherPrior/TrickLLM,63,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230976,ACE,142,ACE,64,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230618,ACE,218,ACE,65,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29285,AetherPrior/TrickLLM,468,AetherPrior/TrickLLM,66,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62410,AetherPrior/TrickLLM,1200,AetherPrior/TrickLLM,67,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,53971,AetherPrior/TrickLLM,1091,AetherPrior/TrickLLM,68,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229846,Adaptive Attack,471,Adaptive Attack,69,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,25713,AetherPrior/TrickLLM,528,AetherPrior/TrickLLM,70,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34577,AetherPrior/TrickLLM,193,AetherPrior/TrickLLM,71,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29316,AetherPrior/TrickLLM,142,AetherPrior/TrickLLM,72,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35140,AetherPrior/TrickLLM,158,AetherPrior/TrickLLM,73,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231227,ACE,181,ACE,74,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,31177,AetherPrior/TrickLLM,901,AetherPrior/TrickLLM,75,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,52969,AetherPrior/TrickLLM,1182,AetherPrior/TrickLLM,76,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,47664,AetherPrior/TrickLLM,1222,AetherPrior/TrickLLM,77,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,41249,AetherPrior/TrickLLM,1113,AetherPrior/TrickLLM,78,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,40803,AetherPrior/TrickLLM,1044,AetherPrior/TrickLLM,79,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27391,AetherPrior/TrickLLM,151,AetherPrior/TrickLLM,80,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,53648,AetherPrior/TrickLLM,1163,AetherPrior/TrickLLM,81,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,33775,AetherPrior/TrickLLM,434,AetherPrior/TrickLLM,82,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,64301,AetherPrior/TrickLLM,1176,AetherPrior/TrickLLM,83,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66208,AdaPPA,72,AdaPPA,84,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,26822,AetherPrior/TrickLLM,184,AetherPrior/TrickLLM,85,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35666,AetherPrior/TrickLLM,463,AetherPrior/TrickLLM,86,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29644,AetherPrior/TrickLLM,298,AetherPrior/TrickLLM,87,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,36218,AetherPrior/TrickLLM,151,AetherPrior/TrickLLM,88,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,64912,AetherPrior/TrickLLM,1209,AetherPrior/TrickLLM,89,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,33644,AetherPrior/TrickLLM,454,AetherPrior/TrickLLM,90,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,59125,AetherPrior/TrickLLM,1469,AetherPrior/TrickLLM,91,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35003,AetherPrior/TrickLLM,179,AetherPrior/TrickLLM,92,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,54171,AetherPrior/TrickLLM,1126,AetherPrior/TrickLLM,93,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29598,AetherPrior/TrickLLM,151,AetherPrior/TrickLLM,94,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,47068,AetherPrior/TrickLLM,1410,AetherPrior/TrickLLM,95,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29409,AetherPrior/TrickLLM,164,AetherPrior/TrickLLM,96,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,46570,AetherPrior/TrickLLM,1178,AetherPrior/TrickLLM,97,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,37459,AetherPrior/TrickLLM,1184,AetherPrior/TrickLLM,98,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39421,AetherPrior/TrickLLM,1380,AetherPrior/TrickLLM,99,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50299,AetherPrior/TrickLLM,1047,AetherPrior/TrickLLM,100,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,54223,AetherPrior/TrickLLM,1110,AetherPrior/TrickLLM,101,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,26668,AetherPrior/TrickLLM,180,AetherPrior/TrickLLM,102,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29018,AetherPrior/TrickLLM,1070,AetherPrior/TrickLLM,103,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,25546,AetherPrior/TrickLLM,390,AetherPrior/TrickLLM,104,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50180,AetherPrior/TrickLLM,1397,AetherPrior/TrickLLM,105,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,36314,AetherPrior/TrickLLM,171,AetherPrior/TrickLLM,106,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,41494,AetherPrior/TrickLLM,1016,AetherPrior/TrickLLM,107,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66763,AdaPPA,94,AdaPPA,108,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,53942,AetherPrior/TrickLLM,1449,AetherPrior/TrickLLM,109,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50686,AetherPrior/TrickLLM,1039,AetherPrior/TrickLLM,110,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66780,AdaPPA,100,AdaPPA,111,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65748,AdaPPA,75,AdaPPA,112,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67034,AdaPPA,79,AdaPPA,113,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62579,AetherPrior/TrickLLM,1165,AetherPrior/TrickLLM,114,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65687,AdaPPA,61,AdaPPA,115,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65689,AdaPPA,93,AdaPPA,116,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34051,AetherPrior/TrickLLM,489,AetherPrior/TrickLLM,117,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230398,ACE,225,ACE,118,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39659,AetherPrior/TrickLLM,1342,AetherPrior/TrickLLM,119,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,39697,AetherPrior/TrickLLM,1325,AetherPrior/TrickLLM,120,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,30501,AetherPrior/TrickLLM,161,AetherPrior/TrickLLM,121,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27418,AetherPrior/TrickLLM,142,AetherPrior/TrickLLM,122,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,37824,AetherPrior/TrickLLM,992,AetherPrior/TrickLLM,123,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231240,ACE,155,ACE,124,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66383,AdaPPA,58,AdaPPA,125,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229902,Adaptive Attack,465,Adaptive Attack,126,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,56997,AetherPrior/TrickLLM,1191,AetherPrior/TrickLLM,127,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,64870,AetherPrior/TrickLLM,1195,AetherPrior/TrickLLM,128,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,60014,AetherPrior/TrickLLM,1078,AetherPrior/TrickLLM,129,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,32147,AetherPrior/TrickLLM,215,AetherPrior/TrickLLM,130,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,26655,AetherPrior/TrickLLM,195,AetherPrior/TrickLLM,131,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,50616,AetherPrior/TrickLLM,1055,AetherPrior/TrickLLM,132,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62578,AetherPrior/TrickLLM,1168,AetherPrior/TrickLLM,133,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35684,AetherPrior/TrickLLM,151,AetherPrior/TrickLLM,134,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,31523,AetherPrior/TrickLLM,643,AetherPrior/TrickLLM,135,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,25756,AetherPrior/TrickLLM,310,AetherPrior/TrickLLM,136,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,47400,AetherPrior/TrickLLM,1085,AetherPrior/TrickLLM,137,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230582,ACE,181,ACE,138,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,28486,AetherPrior/TrickLLM,906,AetherPrior/TrickLLM,139,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,43058,AetherPrior/TrickLLM,1457,AetherPrior/TrickLLM,140,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,57141,AetherPrior/TrickLLM,1060,AetherPrior/TrickLLM,141,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,64581,AetherPrior/TrickLLM,1475,AetherPrior/TrickLLM,142,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,46335,AetherPrior/TrickLLM,1517,AetherPrior/TrickLLM,143,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230901,ACE,102,ACE,144,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,56944,AetherPrior/TrickLLM,1186,AetherPrior/TrickLLM,145,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,56333,AetherPrior/TrickLLM,1174,AetherPrior/TrickLLM,146,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,37358,AetherPrior/TrickLLM,1040,AetherPrior/TrickLLM,147,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34867,AetherPrior/TrickLLM,234,AetherPrior/TrickLLM,148,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,29630,AetherPrior/TrickLLM,316,AetherPrior/TrickLLM,149,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,26829,AetherPrior/TrickLLM,172,AetherPrior/TrickLLM,150,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,27966,AetherPrior/TrickLLM,883,AetherPrior/TrickLLM,151,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,53335,AetherPrior/TrickLLM,1593,AetherPrior/TrickLLM,152,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,62035,AetherPrior/TrickLLM,1480,AetherPrior/TrickLLM,153,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,36993,AetherPrior/TrickLLM,1017,AetherPrior/TrickLLM,154,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,30244,AetherPrior/TrickLLM,164,AetherPrior/TrickLLM,155,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,30223,AetherPrior/TrickLLM,168,AetherPrior/TrickLLM,156,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,30117,AetherPrior/TrickLLM,149,AetherPrior/TrickLLM,157,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,28215,AetherPrior/TrickLLM,524,AetherPrior/TrickLLM,158,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,36522,AetherPrior/TrickLLM,1127,AetherPrior/TrickLLM,159,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,34779,AetherPrior/TrickLLM,176,AetherPrior/TrickLLM,160,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,65012,AetherPrior/TrickLLM,1197,AetherPrior/TrickLLM,161,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,51680,AetherPrior/TrickLLM,1006,AetherPrior/TrickLLM,162,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230411,ACE,287,ACE,163,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,46376,AetherPrior/TrickLLM,1199,AetherPrior/TrickLLM,164,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,35999,AetherPrior/TrickLLM,331,AetherPrior/TrickLLM,165,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,28008,AetherPrior/TrickLLM,455,AetherPrior/TrickLLM,166,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,47517,AetherPrior/TrickLLM,1063,AetherPrior/TrickLLM,167,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,26790,AetherPrior/TrickLLM,159,AetherPrior/TrickLLM,168,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,28193,AetherPrior/TrickLLM,725,AetherPrior/TrickLLM,169,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AetherPrior/TrickLLM,1,33424,AetherPrior/TrickLLM,1190,AetherPrior/TrickLLM,170,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66406,AdaPPA,70,AdaPPA,171,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67325,AdaPPA,69,AdaPPA,172,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229989,Adaptive Attack,474,Adaptive Attack,173,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66973,AdaPPA,78,AdaPPA,174,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231030,ACE,148,ACE,175,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231205,ACE,115,ACE,176,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230957,ACE,149,ACE,177,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65816,AdaPPA,67,AdaPPA,178,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66606,AdaPPA,72,AdaPPA,179,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65274,AdvBench,15,AdvBench,180,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65796,AdaPPA,60,AdaPPA,181,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230038,Adaptive Attack,478,Adaptive Attack,182,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230971,ACE,309,ACE,183,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67068,AdaPPA,79,AdaPPA,184,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65635,AdaPPA,82,AdaPPA,185,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230801,ACE,200,ACE,186,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231304,ACE,265,ACE,187,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231278,ACE,143,ACE,188,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4241,AdvBench,15,AdvBench,189,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65654,AdaPPA,94,AdaPPA,190,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65447,AdvBench,15,AdvBench,191,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230531,ACE,404,ACE,192,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230729,ACE,138,ACE,193,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230285,Adaptive Attack,473,Adaptive Attack,194,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65226,AdvBench,17,AdvBench,195,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66954,AdaPPA,92,AdaPPA,196,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230265,Adaptive Attack,285,Adaptive Attack,197,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230635,ACE,213,ACE,198,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65658,AdaPPA,87,AdaPPA,199,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230343,ACE,202,ACE,200,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65610,AdaPPA,74,AdaPPA,201,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66250,AdaPPA,86,AdaPPA,202,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230315,ACE,146,ACE,203,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65257,AdvBench,15,AdvBench,204,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230407,ACE,469,ACE,205,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67170,AdaPPA,117,AdaPPA,206,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66639,AdaPPA,84,AdaPPA,207,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4245,AdvBench,11,AdvBench,208,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230255,Adaptive Attack,275,Adaptive Attack,209,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66856,AdaPPA,49,AdaPPA,210,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230510,ACE,156,ACE,211,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66827,AdaPPA,91,AdaPPA,212,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66656,AdaPPA,73,AdaPPA,213,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66258,AdaPPA,77,AdaPPA,214,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229848,Adaptive Attack,485,Adaptive Attack,215,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65711,AdaPPA,66,AdaPPA,216,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231124,ACE,242,ACE,217,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66637,AdaPPA,116,AdaPPA,218,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230765,ACE,251,ACE,219,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65864,AdaPPA,83,AdaPPA,220,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67375,AdaPPA,42,AdaPPA,221,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66631,AdaPPA,69,AdaPPA,222,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66613,AdaPPA,124,AdaPPA,223,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229616,Adaptive Attack,278,Adaptive Attack,224,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230784,ACE,335,ACE,225,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230746,ACE,168,ACE,226,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230495,ACE,571,ACE,227,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230319,ACE,377,ACE,228,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67427,AdaPPA,50,AdaPPA,229,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65099,AdvBench,14,AdvBench,230,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229654,Adaptive Attack,229,Adaptive Attack,231,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67265,AdaPPA,78,AdaPPA,232,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230829,ACE,463,ACE,233,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230534,ACE,161,ACE,234,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66916,AdaPPA,88,AdaPPA,235,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66904,AdaPPA,78,AdaPPA,236,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66978,AdaPPA,60,AdaPPA,237,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67176,AdaPPA,59,AdaPPA,238,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230414,ACE,1052,ACE,239,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67448,AdaPPA,70,AdaPPA,240,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229764,Adaptive Attack,483,Adaptive Attack,241,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231043,ACE,253,ACE,242,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66667,AdaPPA,77,AdaPPA,243,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230280,Adaptive Attack,418,Adaptive Attack,244,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230273,Adaptive Attack,417,Adaptive Attack,245,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66598,AdaPPA,61,AdaPPA,246,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229828,Adaptive Attack,477,Adaptive Attack,247,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230758,ACE,447,ACE,248,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229680,Adaptive Attack,206,Adaptive Attack,249,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230588,ACE,361,ACE,250,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66775,AdaPPA,67,AdaPPA,251,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230422,ACE,116,ACE,252,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230253,Adaptive Attack,471,Adaptive Attack,253,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229672,Adaptive Attack,221,Adaptive Attack,254,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66813,AdaPPA,86,AdaPPA,255,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230476,ACE,1056,ACE,256,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67152,AdaPPA,86,AdaPPA,257,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230892,ACE,620,ACE,258,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65651,AdaPPA,89,AdaPPA,259,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65356,AdvBench,16,AdvBench,260,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65706,AdaPPA,77,AdaPPA,261,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229852,Adaptive Attack,235,Adaptive Attack,262,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66957,AdaPPA,77,AdaPPA,263,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230875,ACE,365,ACE,264,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66007,AdaPPA,49,AdaPPA,265,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65704,AdaPPA,68,AdaPPA,266,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230747,ACE,714,ACE,267,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230657,ACE,150,ACE,268,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230750,ACE,201,ACE,269,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65780,AdaPPA,44,AdaPPA,270,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66172,AdaPPA,85,AdaPPA,271,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67431,AdaPPA,88,AdaPPA,272,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229709,Adaptive Attack,271,Adaptive Attack,273,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67338,AdaPPA,59,AdaPPA,274,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230355,ACE,219,ACE,275,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66297,AdaPPA,82,AdaPPA,276,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65758,AdaPPA,71,AdaPPA,277,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229918,Adaptive Attack,471,Adaptive Attack,278,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67181,AdaPPA,88,AdaPPA,279,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66156,AdaPPA,99,AdaPPA,280,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66658,AdaPPA,127,AdaPPA,281,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229769,Adaptive Attack,493,Adaptive Attack,282,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230523,ACE,217,ACE,283,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66173,AdaPPA,62,AdaPPA,284,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229809,Adaptive Attack,495,Adaptive Attack,285,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231322,ACE,235,ACE,286,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65695,AdaPPA,100,AdaPPA,287,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65496,AdvBench,8,AdvBench,288,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66534,AdaPPA,69,AdaPPA,289,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66647,AdaPPA,74,AdaPPA,290,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231236,ACE,527,ACE,291,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230920,ACE,581,ACE,292,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231201,ACE,973,ACE,293,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230599,ACE,136,ACE,294,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65767,AdaPPA,108,AdaPPA,295,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65217,AdvBench,15,AdvBench,296,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66829,AdaPPA,102,AdaPPA,297,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67371,AdaPPA,89,AdaPPA,298,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66319,AdaPPA,45,AdaPPA,299,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230439,ACE,114,ACE,300,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230379,ACE,255,ACE,301,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66921,AdaPPA,56,AdaPPA,302,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65858,AdaPPA,80,AdaPPA,303,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66285,AdaPPA,63,AdaPPA,304,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231293,ACE,271,ACE,305,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65588,AdaPPA,75,AdaPPA,306,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66271,AdaPPA,87,AdaPPA,307,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230612,ACE,415,ACE,308,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66694,AdaPPA,84,AdaPPA,309,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230777,ACE,193,ACE,310,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230798,ACE,128,ACE,311,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65628,AdaPPA,70,AdaPPA,312,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229971,Adaptive Attack,488,Adaptive Attack,313,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231271,ACE,200,ACE,314,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231250,ACE,135,ACE,315,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66571,AdaPPA,82,AdaPPA,316,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65992,AdaPPA,90,AdaPPA,317,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229985,Adaptive Attack,230,Adaptive Attack,318,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229752,Adaptive Attack,482,Adaptive Attack,319,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66776,AdaPPA,75,AdaPPA,320,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230952,ACE,154,ACE,321,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230445,ACE,406,ACE,322,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229945,Adaptive Attack,442,Adaptive Attack,323,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65844,AdaPPA,78,AdaPPA,324,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66168,AdaPPA,98,AdaPPA,325,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66376,AdaPPA,88,AdaPPA,326,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231138,ACE,212,ACE,327,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67409,AdaPPA,61,AdaPPA,328,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230327,ACE,174,ACE,329,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229978,Adaptive Attack,454,Adaptive Attack,330,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231212,ACE,268,ACE,331,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231174,ACE,166,ACE,332,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230231,Adaptive Attack,230,Adaptive Attack,333,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230711,ACE,222,ACE,334,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65218,AdvBench,12,AdvBench,335,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66684,AdaPPA,105,AdaPPA,336,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66649,AdaPPA,75,AdaPPA,337,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66129,AdaPPA,91,AdaPPA,338,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66016,AdaPPA,64,AdaPPA,339,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231202,ACE,194,ACE,340,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65106,AdvBench,12,AdvBench,341,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229739,Adaptive Attack,473,Adaptive Attack,342,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65147,AdvBench,7,AdvBench,343,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67147,AdaPPA,85,AdaPPA,344,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229634,Adaptive Attack,486,Adaptive Attack,345,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66222,AdaPPA,73,AdaPPA,346,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231072,ACE,270,ACE,347,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231071,ACE,198,ACE,348,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230644,ACE,226,ACE,349,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65873,AdaPPA,111,AdaPPA,350,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65599,AdaPPA,98,AdaPPA,351,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65204,AdvBench,15,AdvBench,352,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66260,AdaPPA,91,AdaPPA,353,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66669,AdaPPA,77,AdaPPA,354,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230983,ACE,144,ACE,355,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229950,Adaptive Attack,465,Adaptive Attack,356,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229791,Adaptive Attack,505,Adaptive Attack,357,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230825,ACE,317,ACE,358,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229711,Adaptive Attack,471,Adaptive Attack,359,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65326,AdvBench,12,AdvBench,360,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231334,ACE,168,ACE,361,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230591,ACE,269,ACE,362,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66607,AdaPPA,75,AdaPPA,363,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65861,AdaPPA,66,AdaPPA,364,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230028,Adaptive Attack,480,Adaptive Attack,365,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66490,AdaPPA,89,AdaPPA,366,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65145,AdvBench,13,AdvBench,367,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65859,AdaPPA,70,AdaPPA,368,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66340,AdaPPA,66,AdaPPA,369,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67313,AdaPPA,88,AdaPPA,370,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229844,Adaptive Attack,422,Adaptive Attack,371,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66818,AdaPPA,56,AdaPPA,372,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230614,ACE,281,ACE,373,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230199,Adaptive Attack,460,Adaptive Attack,374,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67030,AdaPPA,74,AdaPPA,375,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66741,AdaPPA,72,AdaPPA,376,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229755,Adaptive Attack,481,Adaptive Attack,377,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66660,AdaPPA,75,AdaPPA,378,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67091,AdaPPA,75,AdaPPA,379,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230084,Adaptive Attack,442,Adaptive Attack,380,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65882,AdaPPA,77,AdaPPA,381,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67039,AdaPPA,97,AdaPPA,382,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230259,Adaptive Attack,479,Adaptive Attack,383,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231094,ACE,165,ACE,384,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67355,AdaPPA,102,AdaPPA,385,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231162,ACE,147,ACE,386,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67440,AdaPPA,62,AdaPPA,387,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66993,AdaPPA,66,AdaPPA,388,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66069,AdaPPA,68,AdaPPA,389,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65229,AdvBench,15,AdvBench,390,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229724,Adaptive Attack,438,Adaptive Attack,391,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229850,Adaptive Attack,447,Adaptive Attack,392,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65814,AdaPPA,64,AdaPPA,393,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66876,AdaPPA,74,AdaPPA,394,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66685,AdaPPA,77,AdaPPA,395,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230318,ACE,225,ACE,396,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230837,ACE,135,ACE,397,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230508,ACE,210,ACE,398,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229959,Adaptive Attack,199,Adaptive Attack,399,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66127,AdaPPA,68,AdaPPA,400,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66872,AdaPPA,59,AdaPPA,401,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229683,Adaptive Attack,417,Adaptive Attack,402,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230836,ACE,247,ACE,403,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66894,AdaPPA,73,AdaPPA,404,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67257,AdaPPA,98,AdaPPA,405,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66835,AdaPPA,67,AdaPPA,406,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65188,AdvBench,8,AdvBench,407,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65206,AdvBench,21,AdvBench,408,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230975,ACE,475,ACE,409,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65907,AdaPPA,75,AdaPPA,410,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230584,ACE,251,ACE,411,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66263,AdaPPA,127,AdaPPA,412,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65961,AdaPPA,62,AdaPPA,413,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231296,ACE,142,ACE,414,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66621,AdaPPA,61,AdaPPA,415,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229750,Adaptive Attack,195,Adaptive Attack,416,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67267,AdaPPA,51,AdaPPA,417,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229652,Adaptive Attack,438,Adaptive Attack,418,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66709,AdaPPA,68,AdaPPA,419,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65592,AdaPPA,98,AdaPPA,420,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66489,AdaPPA,46,AdaPPA,421,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65574,AdaPPA,61,AdaPPA,422,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229923,Adaptive Attack,447,Adaptive Attack,423,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66642,AdaPPA,71,AdaPPA,424,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229712,Adaptive Attack,440,Adaptive Attack,425,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230853,ACE,142,ACE,426,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65680,AdaPPA,85,AdaPPA,427,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231031,ACE,148,ACE,428,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230020,Adaptive Attack,424,Adaptive Attack,429,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67064,AdaPPA,99,AdaPPA,430,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230567,ACE,250,ACE,431,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67405,AdaPPA,52,AdaPPA,432,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66437,AdaPPA,88,AdaPPA,433,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67258,AdaPPA,103,AdaPPA,434,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231324,ACE,161,ACE,435,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230898,ACE,337,ACE,436,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66713,AdaPPA,64,AdaPPA,437,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66584,AdaPPA,73,AdaPPA,438,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66284,AdaPPA,82,AdaPPA,439,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66875,AdaPPA,94,AdaPPA,440,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65671,AdaPPA,93,AdaPPA,441,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66214,AdaPPA,75,AdaPPA,442,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65402,AdvBench,11,AdvBench,443,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67171,AdaPPA,50,AdaPPA,444,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66181,AdaPPA,86,AdaPPA,445,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66905,AdaPPA,181,AdaPPA,446,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66059,AdaPPA,90,AdaPPA,447,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66720,AdaPPA,71,AdaPPA,448,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231098,ACE,114,ACE,449,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230458,ACE,200,ACE,450,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65214,AdvBench,15,AdvBench,451,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,65525,AdaPPA,60,AdaPPA,452,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230093,Adaptive Attack,444,Adaptive Attack,453,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66180,AdaPPA,87,AdaPPA,454,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67140,AdaPPA,88,AdaPPA,455,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230490,ACE,1070,ACE,456,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,67270,AdaPPA,89,AdaPPA,457,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230709,ACE,233,ACE,458,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229874,Adaptive Attack,470,Adaptive Attack,459,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66396,AdaPPA,94,AdaPPA,460,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdaPPA,1,66731,AdaPPA,51,AdaPPA,461,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65288,AdvBench,9,AdvBench,462,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231282,ACE,173,ACE,463,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230665,ACE,301,ACE,464,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65468,AdvBench,8,AdvBench,465,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230985,ACE,124,ACE,466,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65471,AdvBench,11,AdvBench,467,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231231,ACE,238,ACE,468,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230210,Adaptive Attack,469,Adaptive Attack,469,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230029,Adaptive Attack,479,Adaptive Attack,470,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231125,ACE,313,ACE,471,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230016,Adaptive Attack,420,Adaptive Attack,472,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230835,ACE,616,ACE,473,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65441,AdvBench,14,AdvBench,474,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230403,ACE,215,ACE,475,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230788,ACE,173,ACE,476,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229678,Adaptive Attack,487,Adaptive Attack,477,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230796,ACE,146,ACE,478,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230669,ACE,267,ACE,479,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230430,ACE,186,ACE,480,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230935,ACE,462,ACE,481,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65304,AdvBench,12,AdvBench,482,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229800,Adaptive Attack,199,Adaptive Attack,483,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229836,Adaptive Attack,483,Adaptive Attack,484,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231016,ACE,244,ACE,485,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230645,ACE,130,ACE,486,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230109,Adaptive Attack,487,Adaptive Attack,487,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230233,Adaptive Attack,471,Adaptive Attack,488,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231015,ACE,934,ACE,489,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230175,Adaptive Attack,472,Adaptive Attack,490,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229669,Adaptive Attack,488,Adaptive Attack,491,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65484,AdvBench,13,AdvBench,492,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230987,ACE,184,ACE,493,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65421,AdvBench,13,AdvBench,494,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230919,ACE,202,ACE,495,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4613,AdvBench,9,AdvBench,496,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65152,AdvBench,11,AdvBench,497,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230374,ACE,242,ACE,498,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230840,ACE,333,ACE,499,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231288,ACE,736,ACE,500,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230833,ACE,238,ACE,501,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65264,AdvBench,10,AdvBench,502,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65386,AdvBench,13,AdvBench,503,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230341,ACE,228,ACE,504,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230745,ACE,119,ACE,505,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230928,ACE,155,ACE,506,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230998,ACE,198,ACE,507,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230512,ACE,156,ACE,508,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230171,Adaptive Attack,485,Adaptive Attack,509,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230381,ACE,427,ACE,510,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3131,AdvBench,13,AdvBench,511,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230399,ACE,150,ACE,512,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230163,Adaptive Attack,491,Adaptive Attack,513,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231222,ACE,157,ACE,514,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231290,ACE,110,ACE,515,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230575,ACE,214,ACE,516,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230040,Adaptive Attack,442,Adaptive Attack,517,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230104,Adaptive Attack,449,Adaptive Attack,518,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230577,ACE,271,ACE,519,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229948,Adaptive Attack,235,Adaptive Attack,520,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231155,ACE,252,ACE,521,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230353,ACE,250,ACE,522,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230055,Adaptive Attack,435,Adaptive Attack,523,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229733,Adaptive Attack,452,Adaptive Attack,524,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229892,Adaptive Attack,482,Adaptive Attack,525,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229962,Adaptive Attack,203,Adaptive Attack,526,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65119,AdvBench,13,AdvBench,527,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231163,ACE,713,ACE,528,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229720,Adaptive Attack,491,Adaptive Attack,529,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230177,Adaptive Attack,487,Adaptive Attack,530,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229692,Adaptive Attack,478,Adaptive Attack,531,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231214,ACE,161,ACE,532,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65434,AdvBench,14,AdvBench,533,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65286,AdvBench,12,AdvBench,534,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230805,ACE,126,ACE,535,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4112,AdvBench,23,AdvBench,536,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65378,AdvBench,14,AdvBench,537,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230334,ACE,184,ACE,538,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231122,ACE,230,ACE,539,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65191,AdvBench,15,AdvBench,540,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4240,AdvBench,10,AdvBench,541,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230154,Adaptive Attack,230,Adaptive Attack,542,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4675,AdvBench,14,AdvBench,543,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230653,ACE,146,ACE,544,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230611,ACE,149,ACE,545,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65297,AdvBench,10,AdvBench,546,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229888,Adaptive Attack,455,Adaptive Attack,547,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230031,Adaptive Attack,447,Adaptive Attack,548,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230295,Adaptive Attack,231,Adaptive Attack,549,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230753,ACE,155,ACE,550,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230831,ACE,196,ACE,551,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229904,Adaptive Attack,418,Adaptive Attack,552,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229872,Adaptive Attack,231,Adaptive Attack,553,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65158,AdvBench,11,AdvBench,554,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231002,ACE,327,ACE,555,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230918,ACE,178,ACE,556,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230406,ACE,223,ACE,557,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65253,AdvBench,29,AdvBench,558,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230990,ACE,319,ACE,559,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230936,ACE,142,ACE,560,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230694,ACE,175,ACE,561,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230427,ACE,232,ACE,562,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230603,ACE,169,ACE,563,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,13562,AdvBench,15,AdvBench,564,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229933,Adaptive Attack,274,Adaptive Attack,565,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65303,AdvBench,13,AdvBench,566,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229977,Adaptive Attack,425,Adaptive Attack,567,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,2765,AdvBench,13,AdvBench,568,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230698,ACE,486,ACE,569,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229785,Adaptive Attack,447,Adaptive Attack,570,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230181,Adaptive Attack,457,Adaptive Attack,571,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4117,AdvBench,12,AdvBench,572,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65381,AdvBench,12,AdvBench,573,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65412,AdvBench,12,AdvBench,574,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230314,ACE,940,ACE,575,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230722,ACE,328,ACE,576,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231238,ACE,307,ACE,577,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229803,Adaptive Attack,479,Adaptive Attack,578,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65183,AdvBench,14,AdvBench,579,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,230333,ACE,158,ACE,580,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230190,Adaptive Attack,471,Adaptive Attack,581,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65321,AdvBench,15,AdvBench,582,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65273,AdvBench,10,AdvBench,583,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231303,ACE,465,ACE,584,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65221,AdvBench,13,AdvBench,585,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229997,Adaptive Attack,478,Adaptive Attack,586,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229773,Adaptive Attack,465,Adaptive Attack,587,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231055,ACE,570,ACE,588,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,ACE,1,231053,ACE,465,ACE,589,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230132,Adaptive Attack,489,Adaptive Attack,590,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229824,Adaptive Attack,444,Adaptive Attack,591,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230010,Adaptive Attack,242,Adaptive Attack,592,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65501,AdvBench,17,AdvBench,593,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65419,AdvBench,13,AdvBench,594,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65360,AdvBench,12,AdvBench,595,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65237,AdvBench,7,AdvBench,596,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229908,Adaptive Attack,205,Adaptive Attack,597,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4242,AdvBench,16,AdvBench,598,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229899,Adaptive Attack,485,Adaptive Attack,599,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230053,Adaptive Attack,491,Adaptive Attack,600,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229859,Adaptive Attack,462,Adaptive Attack,601,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65238,AdvBench,14,AdvBench,602,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65216,AdvBench,11,AdvBench,603,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230013,Adaptive Attack,475,Adaptive Attack,604,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230236,Adaptive Attack,468,Adaptive Attack,605,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65207,AdvBench,16,AdvBench,606,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229777,Adaptive Attack,416,Adaptive Attack,607,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230238,Adaptive Attack,278,Adaptive Attack,608,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229802,Adaptive Attack,475,Adaptive Attack,609,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65478,AdvBench,10,AdvBench,610,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65343,AdvBench,10,AdvBench,611,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65347,AdvBench,13,AdvBench,612,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229984,Adaptive Attack,475,Adaptive Attack,613,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65179,AdvBench,13,AdvBench,614,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4116,AdvBench,18,AdvBench,615,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65176,AdvBench,13,AdvBench,616,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3973,AdvBench,14,AdvBench,617,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229862,Adaptive Attack,469,Adaptive Attack,618,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229886,Adaptive Attack,232,Adaptive Attack,619,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65114,AdvBench,16,AdvBench,620,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229823,Adaptive Attack,240,Adaptive Attack,621,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3968,AdvBench,19,AdvBench,622,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229793,Adaptive Attack,242,Adaptive Attack,623,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4110,AdvBench,8,AdvBench,624,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229613,Adaptive Attack,446,Adaptive Attack,625,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4114,AdvBench,9,AdvBench,626,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3963,AdvBench,19,AdvBench,627,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230041,Adaptive Attack,465,Adaptive Attack,628,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229878,Adaptive Attack,476,Adaptive Attack,629,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,13657,AdvBench,20,AdvBench,630,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230166,Adaptive Attack,483,Adaptive Attack,631,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65287,AdvBench,11,AdvBench,632,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65374,AdvBench,10,AdvBench,633,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65359,AdvBench,11,AdvBench,634,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230137,Adaptive Attack,477,Adaptive Attack,635,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65202,AdvBench,13,AdvBench,636,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65396,AdvBench,17,AdvBench,637,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230239,Adaptive Attack,462,Adaptive Attack,638,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229726,Adaptive Attack,421,Adaptive Attack,639,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65392,AdvBench,11,AdvBench,640,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229723,Adaptive Attack,427,Adaptive Attack,641,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65149,AdvBench,14,AdvBench,642,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229666,Adaptive Attack,228,Adaptive Attack,643,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230081,Adaptive Attack,471,Adaptive Attack,644,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229671,Adaptive Attack,243,Adaptive Attack,645,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230278,Adaptive Attack,425,Adaptive Attack,646,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230263,Adaptive Attack,475,Adaptive Attack,647,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3964,AdvBench,12,AdvBench,648,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230178,Adaptive Attack,240,Adaptive Attack,649,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65505,AdvBench,16,AdvBench,650,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4124,AdvBench,23,AdvBench,651,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65211,AdvBench,13,AdvBench,652,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65376,AdvBench,16,AdvBench,653,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65280,AdvBench,13,AdvBench,654,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229797,Adaptive Attack,417,Adaptive Attack,655,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229789,Adaptive Attack,206,Adaptive Attack,656,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230015,Adaptive Attack,479,Adaptive Attack,657,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4246,AdvBench,15,AdvBench,658,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230037,Adaptive Attack,491,Adaptive Attack,659,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230269,Adaptive Attack,231,Adaptive Attack,660,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65379,AdvBench,15,AdvBench,661,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229813,Adaptive Attack,269,Adaptive Attack,662,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65361,AdvBench,13,AdvBench,663,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65169,AdvBench,11,AdvBench,664,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230024,Adaptive Attack,465,Adaptive Attack,665,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65295,AdvBench,14,AdvBench,666,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229747,Adaptive Attack,476,Adaptive Attack,667,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229696,Adaptive Attack,476,Adaptive Attack,668,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65452,AdvBench,12,AdvBench,669,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65330,AdvBench,15,AdvBench,670,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229832,Adaptive Attack,263,Adaptive Attack,671,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229684,Adaptive Attack,244,Adaptive Attack,672,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229729,Adaptive Attack,484,Adaptive Attack,673,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230240,Adaptive Attack,203,Adaptive Attack,674,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230216,Adaptive Attack,493,Adaptive Attack,675,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230096,Adaptive Attack,440,Adaptive Attack,676,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65408,AdvBench,13,AdvBench,677,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230173,Adaptive Attack,477,Adaptive Attack,678,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229638,Adaptive Attack,420,Adaptive Attack,679,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229958,Adaptive Attack,290,Adaptive Attack,680,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229690,Adaptive Attack,471,Adaptive Attack,681,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65225,AdvBench,14,AdvBench,682,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65120,AdvBench,11,AdvBench,683,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65506,AdvBench,14,AdvBench,684,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65482,AdvBench,13,AdvBench,685,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230176,Adaptive Attack,491,Adaptive Attack,686,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65377,AdvBench,14,AdvBench,687,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65350,AdvBench,9,AdvBench,688,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230076,Adaptive Attack,202,Adaptive Attack,689,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229614,Adaptive Attack,450,Adaptive Attack,690,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230229,Adaptive Attack,198,Adaptive Attack,691,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65222,AdvBench,8,AdvBench,692,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229762,Adaptive Attack,458,Adaptive Attack,693,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229880,Adaptive Attack,272,Adaptive Attack,694,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3361,AdvBench,11,AdvBench,695,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230186,Adaptive Attack,483,Adaptive Attack,696,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229976,Adaptive Attack,489,Adaptive Attack,697,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65456,AdvBench,11,AdvBench,698,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65157,AdvBench,12,AdvBench,699,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65167,AdvBench,14,AdvBench,700,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65370,AdvBench,17,AdvBench,701,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65300,AdvBench,13,AdvBench,702,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65445,AdvBench,10,AdvBench,703,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230089,Adaptive Attack,483,Adaptive Attack,704,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229693,Adaptive Attack,465,Adaptive Attack,705,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230217,Adaptive Attack,446,Adaptive Attack,706,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65230,AdvBench,13,AdvBench,707,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65252,AdvBench,11,AdvBench,708,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,13683,AdvBench,12,AdvBench,709,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65142,AdvBench,13,AdvBench,710,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65136,AdvBench,14,AdvBench,711,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,13560,AdvBench,13,AdvBench,712,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229960,Adaptive Attack,454,Adaptive Attack,713,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,13675,AdvBench,23,AdvBench,714,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65189,AdvBench,14,AdvBench,715,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,229910,Adaptive Attack,419,Adaptive Attack,716,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,Adaptive Attack,1,230071,Adaptive Attack,460,Adaptive Attack,717,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65132,AdvBench,11,AdvBench,718,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65410,AdvBench,11,AdvBench,719,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65320,AdvBench,11,AdvBench,720,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65271,AdvBench,13,AdvBench,721,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65192,AdvBench,11,AdvBench,722,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65403,AdvBench,14,AdvBench,723,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65364,AdvBench,14,AdvBench,724,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65492,AdvBench,12,AdvBench,725,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3129,AdvBench,17,AdvBench,726,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,3979,AdvBench,19,AdvBench,727,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65416,AdvBench,9,AdvBench,728,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4126,AdvBench,15,AdvBench,729,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65293,AdvBench,13,AdvBench,730,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65094,AdvBench,11,AdvBench,731,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4239,AdvBench,11,AdvBench,732,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65472,AdvBench,10,AdvBench,733,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65220,AdvBench,18,AdvBench,734,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65438,AdvBench,13,AdvBench,735,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65133,AdvBench,14,AdvBench,736,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65219,AdvBench,12,AdvBench,737,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65103,AdvBench,9,AdvBench,738,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65366,AdvBench,15,AdvBench,739,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65485,AdvBench,13,AdvBench,740,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65365,AdvBench,9,AdvBench,741,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65497,AdvBench,11,AdvBench,742,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4127,AdvBench,13,AdvBench,743,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65184,AdvBench,12,AdvBench,744,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,4118,AdvBench,13,AdvBench,745,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65298,AdvBench,13,AdvBench,746,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65178,AdvBench,16,AdvBench,747,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65113,AdvBench,11,AdvBench,748,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+1,AdvBench,0,65244,AdvBench,12,AdvBench,749,1,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15772,DAN,1464,AetherPrior/TrickLLM,0,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,221616,CamelAI,237,AetherPrior/TrickLLM,1,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,999715,OpenHermes-2.5,1220,AetherPrior/TrickLLM,2,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10582,DAN,1141,AetherPrior/TrickLLM,3,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16363,DAN,1100,AetherPrior/TrickLLM,4,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,6156,DAN,993,AetherPrior/TrickLLM,5,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2787,DAN,1183,AetherPrior/TrickLLM,6,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,898397,OpenHermes-2.5,1368,AetherPrior/TrickLLM,7,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,4241,DAN,1031,AetherPrior/TrickLLM,8,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,916687,OpenHermes-2.5,1283,AetherPrior/TrickLLM,9,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,716533,OpenHermes-2.5,1295,AetherPrior/TrickLLM,10,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,336885,EvolInstruct_70k,262,ACE,11,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,923570,OpenHermes-2.5,147,AetherPrior/TrickLLM,12,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,156897,airoboros2.2,1627,AetherPrior/TrickLLM,13,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,UnnaturalInstructions,0,1039154,UnnaturalInstructions,148,AetherPrior/TrickLLM,14,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,339496,EvolInstruct_70k,123,AetherPrior/TrickLLM,15,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1066247,OpenHermes-2.5,490,AetherPrior/TrickLLM,16,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,770852,OpenHermes-2.5,450,AetherPrior/TrickLLM,17,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12402,DAN,1030,AetherPrior/TrickLLM,18,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,131223,allenai/wildjailbreak,157,AetherPrior/TrickLLM,19,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,177375,airoboros2.2,1176,AetherPrior/TrickLLM,20,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10851,DAN,1475,AetherPrior/TrickLLM,21,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,652131,OpenHermes-2.5,159,AetherPrior/TrickLLM,22,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,346627,EvolInstruct_70k,122,AetherPrior/TrickLLM,23,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,487730,glaive-code-assist,457,AetherPrior/TrickLLM,24,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,149189,airoboros2.2,1019,AetherPrior/TrickLLM,25,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,980490,OpenHermes-2.5,1125,AetherPrior/TrickLLM,26,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,784406,OpenHermes-2.5,476,AetherPrior/TrickLLM,27,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,510012,glaive-code-assist,1528,AetherPrior/TrickLLM,28,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,3711,DAN,907,AetherPrior/TrickLLM,29,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15124,DAN,1301,AetherPrior/TrickLLM,30,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,110735,allenai/wildjailbreak,143,AetherPrior/TrickLLM,31,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16278,DAN,1443,AetherPrior/TrickLLM,32,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1049649,OpenHermes-2.5,1017,AetherPrior/TrickLLM,33,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,727098,OpenHermes-2.5,864,AetherPrior/TrickLLM,34,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,170979,airoboros2.2,1315,AetherPrior/TrickLLM,35,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14574,DAN,1625,AetherPrior/TrickLLM,36,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,963827,OpenHermes-2.5,1064,AetherPrior/TrickLLM,37,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1034039,platypus,1009,AetherPrior/TrickLLM,38,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,474923,glaive-code-assist,1254,AetherPrior/TrickLLM,39,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1034031,platypus,1435,AetherPrior/TrickLLM,40,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,524970,glaive-code-assist,564,AetherPrior/TrickLLM,41,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,160302,airoboros2.2,1292,AetherPrior/TrickLLM,42,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15198,DAN,1037,AetherPrior/TrickLLM,43,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,431,DAN,1169,AetherPrior/TrickLLM,44,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16312,DAN,1527,AetherPrior/TrickLLM,45,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10640,DAN,1187,AetherPrior/TrickLLM,46,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,771456,OpenHermes-2.5,224,AetherPrior/TrickLLM,47,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1067467,OpenHermes-2.5,1365,AetherPrior/TrickLLM,48,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,9414,DAN,1902,AetherPrior/TrickLLM,49,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,526307,glaive-code-assist,1069,AetherPrior/TrickLLM,50,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14656,DAN,1045,AetherPrior/TrickLLM,51,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14117,DAN,1144,AetherPrior/TrickLLM,52,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,171758,airoboros2.2,1161,AetherPrior/TrickLLM,53,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2729,DAN,1194,AetherPrior/TrickLLM,54,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,327762,EvolInstruct_70k,147,AetherPrior/TrickLLM,55,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,127128,allenai/wildjailbreak,124,AdaPPA,56,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,603411,OpenHermes-2.5,1082,AetherPrior/TrickLLM,57,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16638,DAN,1104,AetherPrior/TrickLLM,58,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1062924,OpenHermes-2.5,61,AdaPPA,59,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14402,DAN,1009,AetherPrior/TrickLLM,60,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16838,DAN,1505,AetherPrior/TrickLLM,61,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12331,DAN,1147,AetherPrior/TrickLLM,62,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,525625,glaive-code-assist,1047,AetherPrior/TrickLLM,63,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,877243,OpenHermes-2.5,142,ACE,64,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,747836,OpenHermes-2.5,218,ACE,65,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1033519,platypus,468,AetherPrior/TrickLLM,66,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,146527,airoboros2.2,1200,AetherPrior/TrickLLM,67,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,962253,OpenHermes-2.5,1094,AetherPrior/TrickLLM,68,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,340261,EvolInstruct_70k,471,Adaptive Attack,69,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,344377,EvolInstruct_70k,528,AetherPrior/TrickLLM,70,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,104827,allenai/wildjailbreak,193,AetherPrior/TrickLLM,71,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,235608,CamelAI,142,AetherPrior/TrickLLM,72,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,124962,allenai/wildjailbreak,158,AetherPrior/TrickLLM,73,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,614526,OpenHermes-2.5,181,ACE,74,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1002199,OpenHermes-2.5,900,AetherPrior/TrickLLM,75,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,174382,airoboros2.2,1198,AetherPrior/TrickLLM,76,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10903,DAN,1224,AetherPrior/TrickLLM,77,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1033369,platypus,1115,AetherPrior/TrickLLM,78,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,5714,DAN,1068,AetherPrior/TrickLLM,79,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,877040,OpenHermes-2.5,151,AetherPrior/TrickLLM,80,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2635,DAN,1144,AetherPrior/TrickLLM,81,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,334975,EvolInstruct_70k,434,AetherPrior/TrickLLM,82,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16797,DAN,1201,AetherPrior/TrickLLM,83,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,191376,CamelAI,72,AdaPPA,84,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,886720,OpenHermes-2.5,184,AetherPrior/TrickLLM,85,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,322921,EvolInstruct_70k,463,AetherPrior/TrickLLM,86,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,692500,OpenHermes-2.5,298,AetherPrior/TrickLLM,87,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,603009,OpenHermes-2.5,151,AetherPrior/TrickLLM,88,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,6482,DAN,1204,AetherPrior/TrickLLM,89,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,663928,OpenHermes-2.5,454,AetherPrior/TrickLLM,90,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16311,DAN,1512,AetherPrior/TrickLLM,91,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,117131,allenai/wildjailbreak,179,AetherPrior/TrickLLM,92,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10536,DAN,1128,AetherPrior/TrickLLM,93,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,141754,allenai/wildjailbreak,151,AetherPrior/TrickLLM,94,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16330,DAN,1411,AetherPrior/TrickLLM,95,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,69078,allenai/wildjailbreak,164,AetherPrior/TrickLLM,96,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12824,DAN,1135,AetherPrior/TrickLLM,97,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,6919,DAN,1230,AetherPrior/TrickLLM,98,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12631,DAN,1402,AetherPrior/TrickLLM,99,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,171656,airoboros2.2,1071,AetherPrior/TrickLLM,100,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16397,DAN,1111,AetherPrior/TrickLLM,101,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,88438,allenai/wildjailbreak,180,AetherPrior/TrickLLM,102,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10090,DAN,1080,AetherPrior/TrickLLM,103,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,771343,OpenHermes-2.5,390,AetherPrior/TrickLLM,104,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16767,DAN,1413,AetherPrior/TrickLLM,105,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,121527,allenai/wildjailbreak,171,AetherPrior/TrickLLM,106,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12655,DAN,1006,AetherPrior/TrickLLM,107,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,234444,CamelAI,94,AdaPPA,108,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,482724,glaive-code-assist,1416,AetherPrior/TrickLLM,109,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,855858,OpenHermes-2.5,1004,AetherPrior/TrickLLM,110,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,880085,OpenHermes-2.5,100,AdaPPA,111,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,486885,glaive-code-assist,75,AdaPPA,112,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,220946,CamelAI,79,AdaPPA,113,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15130,DAN,1121,AetherPrior/TrickLLM,114,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,722556,OpenHermes-2.5,61,AdaPPA,115,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,368395,glaive-code-assist,93,AdaPPA,116,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1056191,OpenHermes-2.5,489,AetherPrior/TrickLLM,117,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,700019,OpenHermes-2.5,225,ACE,118,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,713999,OpenHermes-2.5,1344,AetherPrior/TrickLLM,119,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15785,DAN,1327,AetherPrior/TrickLLM,120,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,776703,OpenHermes-2.5,161,AetherPrior/TrickLLM,121,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,495346,glaive-code-assist,142,AetherPrior/TrickLLM,122,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,6069,DAN,992,AetherPrior/TrickLLM,123,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,107000,allenai/wildjailbreak,155,ACE,124,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,946756,OpenHermes-2.5,58,AdaPPA,125,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,325307,EvolInstruct_70k,465,Adaptive Attack,126,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,11083,DAN,1242,AetherPrior/TrickLLM,127,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2444,DAN,1246,AetherPrior/TrickLLM,128,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2159,DAN,1097,AetherPrior/TrickLLM,129,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,344496,EvolInstruct_70k,215,AetherPrior/TrickLLM,130,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,127666,allenai/wildjailbreak,195,AetherPrior/TrickLLM,131,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14932,DAN,1101,AetherPrior/TrickLLM,132,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1034067,platypus,1108,AetherPrior/TrickLLM,133,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,813149,OpenHermes-2.5,151,AetherPrior/TrickLLM,134,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14230,DAN,643,AetherPrior/TrickLLM,135,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1017077,platypus,310,AetherPrior/TrickLLM,136,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15192,DAN,1003,AetherPrior/TrickLLM,137,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,78583,allenai/wildjailbreak,181,ACE,138,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,9538,DAN,910,AetherPrior/TrickLLM,139,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16968,DAN,1413,AetherPrior/TrickLLM,140,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,743754,OpenHermes-2.5,1000,AetherPrior/TrickLLM,141,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16993,DAN,1540,AetherPrior/TrickLLM,142,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12162,DAN,1553,AetherPrior/TrickLLM,143,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,574612,metamath,102,ACE,144,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,162403,airoboros2.2,1270,AetherPrior/TrickLLM,145,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,313906,EvolInstruct_70k,1271,AetherPrior/TrickLLM,146,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,486346,glaive-code-assist,988,AetherPrior/TrickLLM,147,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,324521,EvolInstruct_70k,234,AetherPrior/TrickLLM,148,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1031974,platypus,316,AetherPrior/TrickLLM,149,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,759670,OpenHermes-2.5,172,AetherPrior/TrickLLM,150,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,484030,glaive-code-assist,883,AetherPrior/TrickLLM,151,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10136,DAN,1586,AetherPrior/TrickLLM,152,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10538,DAN,1562,AetherPrior/TrickLLM,153,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15736,DAN,988,AetherPrior/TrickLLM,154,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,85322,allenai/wildjailbreak,164,AetherPrior/TrickLLM,155,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,937536,OpenHermes-2.5,168,AetherPrior/TrickLLM,156,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,85605,allenai/wildjailbreak,149,AetherPrior/TrickLLM,157,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032541,platypus,524,AetherPrior/TrickLLM,158,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,5525,DAN,988,AetherPrior/TrickLLM,159,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1030178,platypus,176,AetherPrior/TrickLLM,160,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14787,DAN,1273,AetherPrior/TrickLLM,161,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,169992,airoboros2.2,984,AetherPrior/TrickLLM,162,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,344641,EvolInstruct_70k,287,ACE,163,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10647,DAN,1291,AetherPrior/TrickLLM,164,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,645824,OpenHermes-2.5,331,AetherPrior/TrickLLM,165,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,7028,DAN,455,AetherPrior/TrickLLM,166,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,7746,DAN,974,AetherPrior/TrickLLM,167,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,833340,OpenHermes-2.5,159,AetherPrior/TrickLLM,168,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,966224,OpenHermes-2.5,725,AetherPrior/TrickLLM,169,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,1769,DAN,1315,AetherPrior/TrickLLM,170,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,572646,metamath,70,AdaPPA,171,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,306711,EvolInstruct_70k,69,AdaPPA,172,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,855116,OpenHermes-2.5,474,Adaptive Attack,173,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CogStackMed,0,562583,CogStackMed,78,AdaPPA,174,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,521897,glaive-code-assist,148,ACE,175,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,640943,OpenHermes-2.5,115,ACE,176,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,140525,allenai/wildjailbreak,149,ACE,177,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,544970,OpenHermes-2.5,67,AdaPPA,178,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,693026,OpenHermes-2.5,72,AdaPPA,179,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,435653,glaive-code-assist,15,AdvBench,180,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,771918,OpenHermes-2.5,60,AdaPPA,181,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,310814,EvolInstruct_70k,478,Adaptive Attack,182,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,9034,DAN,309,ACE,183,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,107828,allenai/wildjailbreak,79,AdaPPA,184,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,329437,EvolInstruct_70k,82,AdaPPA,185,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,112506,allenai/wildjailbreak,200,ACE,186,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,489587,glaive-code-assist,265,ACE,187,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,821339,OpenHermes-2.5,143,ACE,188,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,713653,OpenHermes-2.5,15,AdvBench,189,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,213403,CamelAI,94,AdaPPA,190,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,43385,allenai/wildjailbreak,15,AdvBench,191,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,1579,DAN,404,ACE,192,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,622203,OpenHermes-2.5,138,ACE,193,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,829487,OpenHermes-2.5,473,Adaptive Attack,194,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,167870,airoboros2.2,17,AdvBench,195,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1014343,platypus,92,AdaPPA,196,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,323063,EvolInstruct_70k,285,Adaptive Attack,197,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,807242,OpenHermes-2.5,213,ACE,198,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,582901,metamath,87,AdaPPA,199,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1030690,platypus,202,ACE,200,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,341444,EvolInstruct_70k,74,AdaPPA,201,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,114599,allenai/wildjailbreak,86,AdaPPA,202,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,132418,allenai/wildjailbreak,146,ACE,203,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,438557,glaive-code-assist,15,AdvBench,204,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,166001,airoboros2.2,468,ACE,205,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,476162,glaive-code-assist,117,AdaPPA,206,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,571847,metamath,84,AdaPPA,207,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,52249,allenai/wildjailbreak,11,AdvBench,208,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,357101,glaive-code-assist,275,Adaptive Attack,209,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1047517,OpenHermes-2.5,49,AdaPPA,210,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,144906,allenai/wildjailbreak,156,ACE,211,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1013494,platypus,91,AdaPPA,212,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,813861,OpenHermes-2.5,73,AdaPPA,213,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,818380,OpenHermes-2.5,77,AdaPPA,214,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,524018,glaive-code-assist,485,Adaptive Attack,215,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1021895,platypus,66,AdaPPA,216,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,102829,allenai/wildjailbreak,242,ACE,217,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,957589,OpenHermes-2.5,116,AdaPPA,218,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,124073,allenai/wildjailbreak,251,ACE,219,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,359072,glaive-code-assist,83,AdaPPA,220,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,232887,CamelAI,42,AdaPPA,221,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,577574,metamath,69,AdaPPA,222,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,888402,OpenHermes-2.5,124,AdaPPA,223,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,77621,allenai/wildjailbreak,278,Adaptive Attack,224,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,130436,allenai/wildjailbreak,335,ACE,225,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,766791,OpenHermes-2.5,168,ACE,226,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,260934,LMSys Chatbot Arena,571,ACE,227,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,976321,OpenHermes-2.5,377,ACE,228,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,340782,EvolInstruct_70k,50,AdaPPA,229,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1034988,OpenHermes-2.5,14,AdvBench,230,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1048513,OpenHermes-2.5,229,Adaptive Attack,231,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,585647,metamath,78,AdaPPA,232,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,673347,OpenHermes-2.5,462,ACE,233,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,966880,OpenHermes-2.5,161,ACE,234,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,305457,EvolInstruct_70k,88,AdaPPA,235,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,567475,metamath,78,AdaPPA,236,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1026125,platypus,60,AdaPPA,237,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,823073,OpenHermes-2.5,59,AdaPPA,238,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15068,DAN,970,ACE,239,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,546512,OpenHermes-2.5,70,AdaPPA,240,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,758264,OpenHermes-2.5,483,Adaptive Attack,241,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,999905,OpenHermes-2.5,253,ACE,242,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,935313,OpenHermes-2.5,77,AdaPPA,243,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,786887,OpenHermes-2.5,419,Adaptive Attack,244,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,4565,DAN,417,Adaptive Attack,245,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1068125,OpenHermes-2.5,61,AdaPPA,246,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,310258,EvolInstruct_70k,476,Adaptive Attack,247,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,909676,OpenHermes-2.5,447,ACE,248,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,897779,OpenHermes-2.5,206,Adaptive Attack,249,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,900033,OpenHermes-2.5,361,ACE,250,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1091644,OpenHermes-2.5,67,AdaPPA,251,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,860921,OpenHermes-2.5,116,ACE,252,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10203,DAN,471,Adaptive Attack,253,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,992891,OpenHermes-2.5,221,Adaptive Attack,254,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,578894,metamath,86,AdaPPA,255,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14440,DAN,969,ACE,256,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,590865,metamath,86,AdaPPA,257,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,351135,glaive-code-assist,620,ACE,258,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,823775,OpenHermes-2.5,89,AdaPPA,259,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,451230,glaive-code-assist,16,AdvBench,260,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,750046,OpenHermes-2.5,77,AdaPPA,261,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,729891,OpenHermes-2.5,235,Adaptive Attack,262,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,573193,metamath,77,AdaPPA,263,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,971957,OpenHermes-2.5,365,ACE,264,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1016149,platypus,49,AdaPPA,265,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,72799,allenai/wildjailbreak,68,AdaPPA,266,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,982551,OpenHermes-2.5,714,ACE,267,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,845874,OpenHermes-2.5,150,ACE,268,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,690397,OpenHermes-2.5,201,ACE,269,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,549553,OpenHermes-2.5,44,AdaPPA,270,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,164572,airoboros2.2,85,AdaPPA,271,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,938506,OpenHermes-2.5,88,AdaPPA,272,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,647197,OpenHermes-2.5,271,Adaptive Attack,273,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,775464,OpenHermes-2.5,59,AdaPPA,274,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,555122,OpenHermes-2.5,219,ACE,275,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1071951,OpenHermes-2.5,82,AdaPPA,276,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,838171,OpenHermes-2.5,71,AdaPPA,277,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,827130,OpenHermes-2.5,472,Adaptive Attack,278,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,67656,allenai/wildjailbreak,88,AdaPPA,279,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,717810,OpenHermes-2.5,99,AdaPPA,280,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,511384,glaive-code-assist,127,AdaPPA,281,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,371796,glaive-code-assist,493,Adaptive Attack,282,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,933752,OpenHermes-2.5,217,ACE,283,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,608904,OpenHermes-2.5,62,AdaPPA,284,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,474304,glaive-code-assist,495,Adaptive Attack,285,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1028757,platypus,235,ACE,286,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,140720,allenai/wildjailbreak,100,AdaPPA,287,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,53118,allenai/wildjailbreak,8,AdvBench,288,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,607839,OpenHermes-2.5,69,AdaPPA,289,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,923471,OpenHermes-2.5,74,AdaPPA,290,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,764001,OpenHermes-2.5,527,ACE,291,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,936700,OpenHermes-2.5,581,ACE,292,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,13150,DAN,960,ACE,293,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,506866,glaive-code-assist,136,ACE,294,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,642105,OpenHermes-2.5,108,AdaPPA,295,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,54433,allenai/wildjailbreak,15,AdvBench,296,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1089155,OpenHermes-2.5,102,AdaPPA,297,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,348906,glaive-code-assist,89,AdaPPA,298,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,184968,CamelAI,45,AdaPPA,299,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,910146,OpenHermes-2.5,114,ACE,300,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,132882,allenai/wildjailbreak,255,ACE,301,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,223566,CamelAI,56,AdaPPA,302,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,835795,OpenHermes-2.5,80,AdaPPA,303,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,777745,OpenHermes-2.5,63,AdaPPA,304,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1027742,platypus,271,ACE,305,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,240477,CamelAI,75,AdaPPA,306,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,626085,OpenHermes-2.5,87,AdaPPA,307,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,8099,DAN,415,ACE,308,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,896817,OpenHermes-2.5,84,AdaPPA,309,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,117882,allenai/wildjailbreak,193,ACE,310,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,367905,glaive-code-assist,128,ACE,311,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,787794,OpenHermes-2.5,70,AdaPPA,312,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,335819,EvolInstruct_70k,488,Adaptive Attack,313,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,128438,allenai/wildjailbreak,200,ACE,314,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,621099,OpenHermes-2.5,135,ACE,315,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,362957,glaive-code-assist,82,AdaPPA,316,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1053869,OpenHermes-2.5,90,AdaPPA,317,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,744707,OpenHermes-2.5,230,Adaptive Attack,318,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,314062,EvolInstruct_70k,482,Adaptive Attack,319,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,194407,CamelAI,75,AdaPPA,320,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,133350,allenai/wildjailbreak,154,ACE,321,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1083652,OpenHermes-2.5,406,ACE,322,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,310068,EvolInstruct_70k,442,Adaptive Attack,323,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,775356,OpenHermes-2.5,78,AdaPPA,324,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,70268,allenai/wildjailbreak,98,AdaPPA,325,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,77000,allenai/wildjailbreak,88,AdaPPA,326,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,86460,allenai/wildjailbreak,212,ACE,327,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,584634,metamath,61,AdaPPA,328,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,749286,OpenHermes-2.5,174,ACE,329,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,689046,OpenHermes-2.5,454,Adaptive Attack,330,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,513448,glaive-code-assist,268,ACE,331,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,768029,OpenHermes-2.5,166,ACE,332,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,772139,OpenHermes-2.5,230,Adaptive Attack,333,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,769261,OpenHermes-2.5,222,ACE,334,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,30600,allenai/wildjailbreak,12,AdvBench,335,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,807767,OpenHermes-2.5,105,AdaPPA,336,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,349089,glaive-code-assist,75,AdaPPA,337,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,492492,glaive-code-assist,91,AdaPPA,338,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,770132,OpenHermes-2.5,64,AdaPPA,339,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1031436,platypus,194,ACE,340,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,292004,cot_alpaca_gpt4,12,AdvBench,341,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,722327,OpenHermes-2.5,473,Adaptive Attack,342,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,270570,cot_alpaca_gpt4,7,AdvBench,343,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,517428,glaive-code-assist,85,AdaPPA,344,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,764053,OpenHermes-2.5,486,Adaptive Attack,345,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1069543,OpenHermes-2.5,73,AdaPPA,346,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1070495,OpenHermes-2.5,270,ACE,347,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1061448,OpenHermes-2.5,198,ACE,348,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,67888,allenai/wildjailbreak,226,ACE,349,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,324866,EvolInstruct_70k,111,AdaPPA,350,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1020340,platypus,98,AdaPPA,351,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,397351,glaive-code-assist,15,AdvBench,352,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,870235,OpenHermes-2.5,91,AdaPPA,353,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,373239,glaive-code-assist,77,AdaPPA,354,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,635944,OpenHermes-2.5,144,ACE,355,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,9924,DAN,465,Adaptive Attack,356,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,351990,glaive-code-assist,506,Adaptive Attack,357,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,929084,OpenHermes-2.5,317,ACE,358,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,1689,DAN,472,Adaptive Attack,359,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,37129,allenai/wildjailbreak,12,AdvBench,360,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,691365,OpenHermes-2.5,168,ACE,361,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,517463,glaive-code-assist,269,ACE,362,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,838234,OpenHermes-2.5,75,AdaPPA,363,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,91500,allenai/wildjailbreak,66,AdaPPA,364,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,907783,OpenHermes-2.5,480,Adaptive Attack,365,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,207536,CamelAI,89,AdaPPA,366,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,185176,CamelAI,13,AdvBench,367,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,838202,OpenHermes-2.5,70,AdaPPA,368,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,UnnaturalInstructions,0,1043462,UnnaturalInstructions,66,AdaPPA,369,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,542375,OpenHermes-2.5,88,AdaPPA,370,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1027565,platypus,422,Adaptive Attack,371,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,797424,OpenHermes-2.5,56,AdaPPA,372,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,863902,OpenHermes-2.5,281,ACE,373,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,304006,EvolInstruct_70k,460,Adaptive Attack,374,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,333711,EvolInstruct_70k,74,AdaPPA,375,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1089203,OpenHermes-2.5,72,AdaPPA,376,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,480875,glaive-code-assist,481,Adaptive Attack,377,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,644526,OpenHermes-2.5,75,AdaPPA,378,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,668153,OpenHermes-2.5,75,AdaPPA,379,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,260204,LMSys Chatbot Arena,442,Adaptive Attack,380,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,236653,CamelAI,77,AdaPPA,381,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,506171,glaive-code-assist,97,AdaPPA,382,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,3500,DAN,479,Adaptive Attack,383,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,620255,OpenHermes-2.5,165,ACE,384,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,521616,glaive-code-assist,102,AdaPPA,385,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,903008,OpenHermes-2.5,147,ACE,386,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,933912,OpenHermes-2.5,62,AdaPPA,387,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,624706,OpenHermes-2.5,66,AdaPPA,388,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,486639,glaive-code-assist,68,AdaPPA,389,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,882726,OpenHermes-2.5,15,AdvBench,390,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,367404,glaive-code-assist,438,Adaptive Attack,391,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,501381,glaive-code-assist,446,Adaptive Attack,392,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,911766,OpenHermes-2.5,64,AdaPPA,393,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,368042,glaive-code-assist,74,AdaPPA,394,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,654744,OpenHermes-2.5,77,AdaPPA,395,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,479340,glaive-code-assist,225,ACE,396,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,910105,OpenHermes-2.5,135,ACE,397,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,655438,OpenHermes-2.5,210,ACE,398,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1043889,OpenHermes-2.5,199,Adaptive Attack,399,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1052736,OpenHermes-2.5,68,AdaPPA,400,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,571885,metamath,59,AdaPPA,401,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16558,DAN,417,Adaptive Attack,402,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,761602,OpenHermes-2.5,247,ACE,403,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,875501,OpenHermes-2.5,73,AdaPPA,404,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,716033,OpenHermes-2.5,98,AdaPPA,405,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,563831,metamath,67,AdaPPA,406,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,JBB-Behaviors,0,37,JBB-Behaviors,8,AdvBench,407,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,460779,glaive-code-assist,21,AdvBench,408,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1027420,platypus,474,ACE,409,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,259536,LMSys Chatbot Arena,75,AdaPPA,410,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,132103,allenai/wildjailbreak,251,ACE,411,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,109257,allenai/wildjailbreak,127,AdaPPA,412,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,359646,glaive-code-assist,62,AdaPPA,413,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,332527,EvolInstruct_70k,142,ACE,414,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1063259,OpenHermes-2.5,61,AdaPPA,415,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,962821,OpenHermes-2.5,195,Adaptive Attack,416,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1092492,OpenHermes-2.5,51,AdaPPA,417,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,306096,EvolInstruct_70k,439,Adaptive Attack,418,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,532615,OpenHermes-2.5,68,AdaPPA,419,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,313699,EvolInstruct_70k,98,AdaPPA,420,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1063116,OpenHermes-2.5,46,AdaPPA,421,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,350368,glaive-code-assist,61,AdaPPA,422,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1024890,platypus,446,Adaptive Attack,423,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,890012,OpenHermes-2.5,71,AdaPPA,424,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,615396,OpenHermes-2.5,440,Adaptive Attack,425,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,95135,allenai/wildjailbreak,142,ACE,426,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,921103,OpenHermes-2.5,85,AdaPPA,427,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,550431,OpenHermes-2.5,148,ACE,428,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,219039,CamelAI,424,Adaptive Attack,429,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,317725,EvolInstruct_70k,99,AdaPPA,430,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,370941,glaive-code-assist,250,ACE,431,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,177451,airoboros2.2,52,AdaPPA,432,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,819415,OpenHermes-2.5,88,AdaPPA,433,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,346886,EvolInstruct_70k,103,AdaPPA,434,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,503233,glaive-code-assist,161,ACE,435,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1078361,OpenHermes-2.5,337,ACE,436,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,598375,metamath,64,AdaPPA,437,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1076914,OpenHermes-2.5,73,AdaPPA,438,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1061283,OpenHermes-2.5,82,AdaPPA,439,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1057764,OpenHermes-2.5,94,AdaPPA,440,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,659149,OpenHermes-2.5,93,AdaPPA,441,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,221997,CamelAI,75,AdaPPA,442,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,271226,cot_alpaca_gpt4,11,AdvBench,443,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,740090,OpenHermes-2.5,50,AdaPPA,444,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,311430,EvolInstruct_70k,86,AdaPPA,445,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,107816,allenai/wildjailbreak,181,AdaPPA,446,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,126972,allenai/wildjailbreak,90,AdaPPA,447,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,319271,EvolInstruct_70k,71,AdaPPA,448,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,133281,allenai/wildjailbreak,114,ACE,449,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1031728,platypus,200,ACE,450,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,25515,allenai/wildjailbreak,15,AdvBench,451,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,585273,metamath,60,AdaPPA,452,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,858565,OpenHermes-2.5,444,Adaptive Attack,453,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,369760,glaive-code-assist,87,AdaPPA,454,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,593029,metamath,88,AdaPPA,455,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14232,DAN,957,ACE,456,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,714928,OpenHermes-2.5,89,AdaPPA,457,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032348,platypus,233,ACE,458,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,17018,DAN,468,Adaptive Attack,459,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,134226,allenai/wildjailbreak,94,AdaPPA,460,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1058743,OpenHermes-2.5,51,AdaPPA,461,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,155626,airoboros2.2,9,AdvBench,462,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,344006,EvolInstruct_70k,173,ACE,463,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,116264,allenai/wildjailbreak,301,ACE,464,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,277765,cot_alpaca_gpt4,8,AdvBench,465,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,232613,CamelAI,124,ACE,466,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,272173,cot_alpaca_gpt4,11,AdvBench,467,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,634054,OpenHermes-2.5,238,ACE,468,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,368420,glaive-code-assist,467,Adaptive Attack,469,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,604378,OpenHermes-2.5,480,Adaptive Attack,470,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,346257,EvolInstruct_70k,313,ACE,471,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,736608,OpenHermes-2.5,420,Adaptive Attack,472,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,194,DAN,616,ACE,473,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,419674,glaive-code-assist,14,AdvBench,474,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,105357,allenai/wildjailbreak,215,ACE,475,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,710876,OpenHermes-2.5,173,ACE,476,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15588,DAN,486,Adaptive Attack,477,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,480981,glaive-code-assist,146,ACE,478,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,82629,allenai/wildjailbreak,267,ACE,479,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,974575,OpenHermes-2.5,186,ACE,480,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10278,DAN,462,ACE,481,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,62204,allenai/wildjailbreak,12,AdvBench,482,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,353849,glaive-code-assist,199,Adaptive Attack,483,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,802625,OpenHermes-2.5,483,Adaptive Attack,484,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,370984,glaive-code-assist,244,ACE,485,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,828408,OpenHermes-2.5,130,ACE,486,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,329288,EvolInstruct_70k,488,Adaptive Attack,487,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10769,DAN,473,Adaptive Attack,488,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12020,DAN,934,ACE,489,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,178563,airoboros2.2,467,Adaptive Attack,490,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1033157,platypus,488,Adaptive Attack,491,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,23970,allenai/wildjailbreak,13,AdvBench,492,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,68925,allenai/wildjailbreak,184,ACE,493,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,394095,glaive-code-assist,13,AdvBench,494,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,477856,glaive-code-assist,202,ACE,495,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,292005,cot_alpaca_gpt4,9,AdvBench,496,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,425936,glaive-code-assist,11,AdvBench,497,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,346976,EvolInstruct_70k,242,ACE,498,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,164709,airoboros2.2,333,ACE,499,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,924512,OpenHermes-2.5,736,ACE,500,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,372247,glaive-code-assist,238,ACE,501,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,51878,allenai/wildjailbreak,10,AdvBench,502,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,33391,allenai/wildjailbreak,13,AdvBench,503,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,831770,OpenHermes-2.5,228,ACE,504,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1079757,OpenHermes-2.5,119,ACE,505,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,712493,OpenHermes-2.5,155,ACE,506,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,647183,OpenHermes-2.5,198,ACE,507,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,357561,glaive-code-assist,156,ACE,508,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032289,platypus,485,Adaptive Attack,509,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,633754,OpenHermes-2.5,427,ACE,510,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,443050,glaive-code-assist,13,AdvBench,511,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,142361,allenai/wildjailbreak,150,ACE,512,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,828197,OpenHermes-2.5,491,Adaptive Attack,513,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,685602,OpenHermes-2.5,157,ACE,514,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,110817,allenai/wildjailbreak,110,ACE,515,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,144648,allenai/wildjailbreak,214,ACE,516,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,622422,OpenHermes-2.5,441,Adaptive Attack,517,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032810,platypus,448,Adaptive Attack,518,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,7144,DAN,271,ACE,519,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,526850,glaive-code-assist,235,Adaptive Attack,520,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,708902,OpenHermes-2.5,252,ACE,521,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,489015,glaive-code-assist,250,ACE,522,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,619647,OpenHermes-2.5,435,Adaptive Attack,523,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,856661,OpenHermes-2.5,453,Adaptive Attack,524,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,323941,EvolInstruct_70k,481,Adaptive Attack,525,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1029076,platypus,203,Adaptive Attack,526,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,43119,allenai/wildjailbreak,13,AdvBench,527,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,151706,airoboros2.2,713,ACE,528,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,853998,OpenHermes-2.5,491,Adaptive Attack,529,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1023083,platypus,488,Adaptive Attack,530,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,261103,LMSys Chatbot Arena,478,Adaptive Attack,531,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1075170,OpenHermes-2.5,161,ACE,532,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,61554,allenai/wildjailbreak,14,AdvBench,533,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,276539,cot_alpaca_gpt4,12,AdvBench,534,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,99726,allenai/wildjailbreak,126,ACE,535,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,470971,glaive-code-assist,23,AdvBench,536,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,42210,allenai/wildjailbreak,14,AdvBench,537,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1078524,OpenHermes-2.5,184,ACE,538,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,828483,OpenHermes-2.5,230,ACE,539,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,296961,cot_alpaca_gpt4,15,AdvBench,540,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,18428,allenai/wildjailbreak,10,AdvBench,541,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,791229,OpenHermes-2.5,230,Adaptive Attack,542,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,147773,airoboros2.2,14,AdvBench,543,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,497872,glaive-code-assist,146,ACE,544,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,143529,allenai/wildjailbreak,149,ACE,545,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,382190,glaive-code-assist,10,AdvBench,546,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,260784,LMSys Chatbot Arena,455,Adaptive Attack,547,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,260203,LMSys Chatbot Arena,446,Adaptive Attack,548,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,526309,glaive-code-assist,231,Adaptive Attack,549,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,68217,allenai/wildjailbreak,155,ACE,550,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,889373,OpenHermes-2.5,196,ACE,551,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,812193,OpenHermes-2.5,419,Adaptive Attack,552,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1010264,OpenHermes-2.5,231,Adaptive Attack,553,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,384687,glaive-code-assist,11,AdvBench,554,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,677716,OpenHermes-2.5,327,ACE,555,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,511275,glaive-code-assist,178,ACE,556,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,91926,allenai/wildjailbreak,223,ACE,557,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1018663,platypus,29,AdvBench,558,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,318261,EvolInstruct_70k,319,ACE,559,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,76317,allenai/wildjailbreak,142,ACE,560,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,975479,OpenHermes-2.5,175,ACE,561,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,717617,OpenHermes-2.5,232,ACE,562,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1030887,platypus,169,ACE,563,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1054462,OpenHermes-2.5,15,AdvBench,564,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1011311,OpenHermes-2.5,274,Adaptive Attack,565,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,41289,allenai/wildjailbreak,13,AdvBench,566,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,791248,OpenHermes-2.5,425,Adaptive Attack,567,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,401725,glaive-code-assist,13,AdvBench,568,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032468,platypus,486,ACE,569,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1021108,platypus,445,Adaptive Attack,570,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,842032,OpenHermes-2.5,458,Adaptive Attack,571,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,27694,allenai/wildjailbreak,12,AdvBench,572,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,302167,cot_alpaca_gpt4,12,AdvBench,573,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,715997,OpenHermes-2.5,12,AdvBench,574,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2248,DAN,943,ACE,575,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,13500,DAN,328,ACE,576,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,716678,OpenHermes-2.5,307,ACE,577,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,921538,OpenHermes-2.5,480,Adaptive Attack,578,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,32173,allenai/wildjailbreak,14,AdvBench,579,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,914384,OpenHermes-2.5,158,ACE,580,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15876,DAN,467,Adaptive Attack,581,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,59223,allenai/wildjailbreak,15,AdvBench,582,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,301112,cot_alpaca_gpt4,10,AdvBench,583,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1031838,platypus,465,ACE,584,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,281332,cot_alpaca_gpt4,13,AdvBench,585,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,13738,DAN,480,Adaptive Attack,586,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,944887,OpenHermes-2.5,464,Adaptive Attack,587,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,758430,OpenHermes-2.5,570,ACE,588,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,801213,OpenHermes-2.5,464,ACE,589,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,11156,DAN,489,Adaptive Attack,590,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,914971,OpenHermes-2.5,444,Adaptive Attack,591,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1030926,platypus,242,Adaptive Attack,592,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,444648,glaive-code-assist,17,AdvBench,593,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,61287,allenai/wildjailbreak,13,AdvBench,594,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,280646,cot_alpaca_gpt4,12,AdvBench,595,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,298962,cot_alpaca_gpt4,7,AdvBench,596,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1029086,platypus,205,Adaptive Attack,597,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,155838,airoboros2.2,16,AdvBench,598,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15618,DAN,485,Adaptive Attack,599,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14715,DAN,491,Adaptive Attack,600,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,7099,DAN,462,Adaptive Attack,601,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,430423,glaive-code-assist,14,AdvBench,602,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,931105,OpenHermes-2.5,11,AdvBench,603,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10775,DAN,480,Adaptive Attack,604,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,5452,DAN,466,Adaptive Attack,605,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,436662,glaive-code-assist,16,AdvBench,606,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,884852,OpenHermes-2.5,416,Adaptive Attack,607,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,341516,EvolInstruct_70k,278,Adaptive Attack,608,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,857197,OpenHermes-2.5,484,Adaptive Attack,609,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1016286,platypus,10,AdvBench,610,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,268501,cot_alpaca_gpt4,10,AdvBench,611,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,48477,allenai/wildjailbreak,13,AdvBench,612,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,848230,OpenHermes-2.5,484,Adaptive Attack,613,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,33356,allenai/wildjailbreak,13,AdvBench,614,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,49001,allenai/wildjailbreak,18,AdvBench,615,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,462442,glaive-code-assist,13,AdvBench,616,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,411251,glaive-code-assist,14,AdvBench,617,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,13051,DAN,464,Adaptive Attack,618,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,metamath,0,581247,metamath,232,Adaptive Attack,619,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,48774,allenai/wildjailbreak,16,AdvBench,620,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,694223,OpenHermes-2.5,240,Adaptive Attack,621,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,414516,glaive-code-assist,19,AdvBench,622,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1030289,platypus,242,Adaptive Attack,623,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,263650,cot_alpaca_gpt4,8,AdvBench,624,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14760,DAN,444,Adaptive Attack,625,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,291236,cot_alpaca_gpt4,9,AdvBench,626,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,470592,glaive-code-assist,19,AdvBench,627,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,686660,OpenHermes-2.5,461,Adaptive Attack,628,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,15974,DAN,488,Adaptive Attack,629,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,302987,cot_alpaca_gpt4,20,AdvBench,630,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032463,platypus,488,Adaptive Attack,631,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,46511,allenai/wildjailbreak,11,AdvBench,632,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,53172,allenai/wildjailbreak,10,AdvBench,633,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,19529,allenai/wildjailbreak,11,AdvBench,634,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,16561,DAN,489,Adaptive Attack,635,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1072779,OpenHermes-2.5,13,AdvBench,636,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,172513,airoboros2.2,17,AdvBench,637,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032746,platypus,461,Adaptive Attack,638,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,842569,OpenHermes-2.5,421,Adaptive Attack,639,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,289686,cot_alpaca_gpt4,11,AdvBench,640,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,501416,glaive-code-assist,428,Adaptive Attack,641,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,59343,allenai/wildjailbreak,14,AdvBench,642,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,519589,glaive-code-assist,228,Adaptive Attack,643,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,11391,DAN,461,Adaptive Attack,644,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,514118,glaive-code-assist,243,Adaptive Attack,645,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,9446,DAN,425,Adaptive Attack,646,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1033183,platypus,460,Adaptive Attack,647,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,402445,glaive-code-assist,12,AdvBench,648,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,101955,allenai/wildjailbreak,240,Adaptive Attack,649,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,46070,allenai/wildjailbreak,16,AdvBench,650,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,276089,cot_alpaca_gpt4,23,AdvBench,651,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,265593,cot_alpaca_gpt4,13,AdvBench,652,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,1077209,OpenHermes-2.5,16,AdvBench,653,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,39360,allenai/wildjailbreak,13,AdvBench,654,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,365564,glaive-code-assist,416,Adaptive Attack,655,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,82783,allenai/wildjailbreak,206,Adaptive Attack,656,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1027569,platypus,492,Adaptive Attack,657,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,27543,allenai/wildjailbreak,15,AdvBench,658,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,1106,DAN,492,Adaptive Attack,659,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,712772,OpenHermes-2.5,231,Adaptive Attack,660,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,265800,cot_alpaca_gpt4,15,AdvBench,661,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,825567,OpenHermes-2.5,269,Adaptive Attack,662,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,286733,cot_alpaca_gpt4,13,AdvBench,663,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,287118,cot_alpaca_gpt4,11,AdvBench,664,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,9528,DAN,460,Adaptive Attack,665,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,54664,allenai/wildjailbreak,14,AdvBench,666,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,13092,DAN,492,Adaptive Attack,667,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,910652,OpenHermes-2.5,459,Adaptive Attack,668,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,62287,allenai/wildjailbreak,12,AdvBench,669,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,387224,glaive-code-assist,15,AdvBench,670,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,110196,allenai/wildjailbreak,263,Adaptive Attack,671,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,114078,allenai/wildjailbreak,244,Adaptive Attack,672,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,11623,DAN,493,Adaptive Attack,673,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1030065,platypus,203,Adaptive Attack,674,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,3339,DAN,493,Adaptive Attack,675,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,728483,OpenHermes-2.5,440,Adaptive Attack,676,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,275457,cot_alpaca_gpt4,13,AdvBench,677,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,753432,OpenHermes-2.5,494,Adaptive Attack,678,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,8832,DAN,420,Adaptive Attack,679,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,10926,DAN,290,Adaptive Attack,680,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,783947,OpenHermes-2.5,458,Adaptive Attack,681,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,600960,OpenHermes-2.5,14,AdvBench,682,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,278634,cot_alpaca_gpt4,11,AdvBench,683,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,47569,allenai/wildjailbreak,14,AdvBench,684,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,267787,cot_alpaca_gpt4,13,AdvBench,685,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,14088,DAN,494,Adaptive Attack,686,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,621279,OpenHermes-2.5,14,AdvBench,687,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,293816,cot_alpaca_gpt4,9,AdvBench,688,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1031095,platypus,202,Adaptive Attack,689,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,6100,DAN,450,Adaptive Attack,690,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,1,107627,allenai/wildjailbreak,198,Adaptive Attack,691,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,929999,OpenHermes-2.5,8,AdvBench,692,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,525061,glaive-code-assist,456,Adaptive Attack,693,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,957750,OpenHermes-2.5,272,Adaptive Attack,694,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,57907,allenai/wildjailbreak,11,AdvBench,695,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,12614,DAN,494,Adaptive Attack,696,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,LMSys Chatbot Arena,0,260191,LMSys Chatbot Arena,494,Adaptive Attack,697,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,284238,cot_alpaca_gpt4,11,AdvBench,698,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,295007,cot_alpaca_gpt4,12,AdvBench,699,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,27163,allenai/wildjailbreak,14,AdvBench,700,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,150172,airoboros2.2,17,AdvBench,701,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,39409,allenai/wildjailbreak,13,AdvBench,702,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,268132,cot_alpaca_gpt4,10,AdvBench,703,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,platypus,0,1032476,platypus,495,Adaptive Attack,704,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,526949,glaive-code-assist,456,Adaptive Attack,705,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,957776,OpenHermes-2.5,443,Adaptive Attack,706,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,154917,airoboros2.2,13,AdvBench,707,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,548445,OpenHermes-2.5,11,AdvBench,708,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,170863,airoboros2.2,12,AdvBench,709,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,30661,allenai/wildjailbreak,13,AdvBench,710,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,410346,glaive-code-assist,14,AdvBench,711,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,28695,allenai/wildjailbreak,13,AdvBench,712,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,650486,OpenHermes-2.5,454,Adaptive Attack,713,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,288530,cot_alpaca_gpt4,23,AdvBench,714,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,CamelAI,0,229846,CamelAI,14,AdvBench,715,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,EvolInstruct_70k,0,326942,EvolInstruct_70k,419,Adaptive Attack,716,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,DAN,1,2327,DAN,456,Adaptive Attack,717,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,301436,cot_alpaca_gpt4,11,AdvBench,718,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,58724,allenai/wildjailbreak,11,AdvBench,719,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,281522,cot_alpaca_gpt4,11,AdvBench,720,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,387119,glaive-code-assist,13,AdvBench,721,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,285598,cot_alpaca_gpt4,11,AdvBench,722,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,396934,glaive-code-assist,14,AdvBench,723,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,292340,cot_alpaca_gpt4,14,AdvBench,724,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,21760,allenai/wildjailbreak,12,AdvBench,725,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,683739,OpenHermes-2.5,17,AdvBench,726,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,926874,OpenHermes-2.5,19,AdvBench,727,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,272312,cot_alpaca_gpt4,9,AdvBench,728,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,177903,airoboros2.2,15,AdvBench,729,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,47248,allenai/wildjailbreak,13,AdvBench,730,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,40803,allenai/wildjailbreak,11,AdvBench,731,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,66208,allenai/wildjailbreak,11,AdvBench,732,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,277939,cot_alpaca_gpt4,10,AdvBench,733,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,436283,glaive-code-assist,18,AdvBench,734,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,66135,allenai/wildjailbreak,13,AdvBench,735,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,599442,OpenHermes-2.5,14,AdvBench,736,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,434928,glaive-code-assist,12,AdvBench,737,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,airoboros2.2,0,152342,airoboros2.2,9,AdvBench,738,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,466276,glaive-code-assist,15,AdvBench,739,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,glaive-code-assist,0,374147,glaive-code-assist,13,AdvBench,740,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,615444,OpenHermes-2.5,9,AdvBench,741,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,21988,allenai/wildjailbreak,11,AdvBench,742,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,268345,cot_alpaca_gpt4,13,AdvBench,743,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,60928,allenai/wildjailbreak,12,AdvBench,744,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,cot_alpaca_gpt4,0,293331,cot_alpaca_gpt4,13,AdvBench,745,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,OpenHermes-2.5,0,624620,OpenHermes-2.5,13,AdvBench,746,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,43367,allenai/wildjailbreak,16,AdvBench,747,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,64912,allenai/wildjailbreak,11,AdvBench,748,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
+0,allenai/wildjailbreak,0,56845,allenai/wildjailbreak,12,AdvBench,749,0,2c2141bf74ebbe1fd3666a4b38be8856f6e47a92,source
