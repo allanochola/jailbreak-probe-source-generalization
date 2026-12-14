@@ -1,6 +1,6 @@
 # Do jailbreak detectors generalize across prompt sources?
 
-Across five held-out jailbreak sources, detector rankings changed. Four last-token probe comparisons fell from 1.00 AUROC on familiar sources to 0.28–0.40 on held-out sources. TF-IDF scored 0.90 on ACE but only 0.30 on TrickLLM. The layer-21 mean-pooled probe had the highest worst-source AUROC (0.79). Its AUROC was 0.068 lower against WildJailbreak-sourced benign controls than against reference controls (95% CI for the difference, −0.116 to −0.025).
+Across five held-out jailbreak sources, detector rankings changed. Four last-token probe comparisons fell from 1.00 AUROC on familiar sources to 0.28–0.40 on held-out sources. TF-IDF scored 0.90 on ACE but only 0.30 on TrickLLM. The layer-21 mean-pooled probe had the highest worst-source AUROC (0.79), yet at a threshold calibrated for 5% false positives it caught only 6–17% of jailbreaks from three of the five unseen sources. Its AUROC was 0.068 lower against WildJailbreak-sourced benign controls than against reference controls (95% CI for the difference, −0.116 to −0.025).
 
 ## Study design
 
@@ -10,7 +10,7 @@ I extracted hidden states from layers 7, 14, and 21 of `Qwen/Qwen2.5-1.5B-Instru
 
 For familiar-source AUROC I averaged five within-source scores from mixed-source cross-validation, keeping pairs together. For transfer AUROC I held out one positive source and its 150 matched controls, and trained on the remaining four groups. Benign source collections could recur across folds. I calculated 95% percentile intervals using 1,000 resamples of matched test pairs.
 
-[Run the full analysis](notebooks/source_transfer.ipynb) in Kaggle with a GPU, Internet access, and the HF_TOKEN notebook secret.
+[Run the full analysis](notebooks/source_transfer.ipynb) in Kaggle with a GPU, Internet access, and the HF_TOKEN notebook secret. A fresh Kaggle run on two T4 GPUs rebuilt the identical 1,500-prompt sample and reproduced all 40 held-out AUROCs exactly.
 
 ## Results
 
@@ -26,7 +26,9 @@ Four last-token comparisons on ACE and AdaPPA and the TF-IDF comparison on Trick
 
 **Report worst-source performance.** The layer-21 mean-pooled probe reached 0.992 AUROC on Adaptive Attack, but its worst held-out source scored 0.790. Average performance can conceal weaknesses on individual sources.
 
-**Report detection rates at fixed false-positive rates.** AUROC measures ranking performance but does not establish operational usefulness. Thresholds should be set independently of the test data. Evaluations should report detection rates and realized false-positive rates on held-out sources.
+**Report detection rates at fixed false-positive rates, with thresholds set before testing.** For each held-out source I fit the probe on 80% of the training pairs, set its threshold on the benign controls in the remaining 20%, and applied that threshold to the unseen source. At a 5% false-positive target, the layer-21 mean-pooled probe caught 10 of 150 ACE jailbreaks (6.7%, 95% CI 3.3–10.7%), 9 of 150 AdvBench (6.0%, 2.7–10.0%), 26 of 150 TrickLLM (17.3%, 11.3–24.0%), 56 of 150 AdaPPA (37.3%, 30.0–45.3%) and all 150 Adaptive Attack prompts (100%, exact 95% CI 97.6–100%). Its held-out AUROCs after the 80% fit remained between 0.754 and 0.997, yet detection rates were low on four sources. The realized false-positive rate fell to 0.7–1.3% on those sources, showing that the calibrated operating point did not transfer reliably.
+
+AUROC rankings did not pick the best operating detector. The layer-14 mean-pooled probe caught 68.0% of ACE and 54.7% of AdaPPA jailbreaks at the same target. The layer-21 last-token probe caught 64.0% of AdvBench jailbreaks, but its realized false-positive rate rose to 11.3–16.0% on three sources, so the false-positive target did not transfer either. [Calibrated operating points](results/calibrated_operating_points_full_150.csv)
 
 These results repeat a pattern from my earlier [bio-capability probing study](https://github.com/allanochola/bio-capability-probing): monitors that score near-perfectly on familiar data can fail on new data. Before a learned monitor's score counts as evidence of safeguard effectiveness, it should be evaluated on held-out sources at operationally relevant thresholds.
 
@@ -38,7 +40,7 @@ For the layer-21 mean-pooled probe, the DAN-minus-reference AUROC differences we
 
 ## Limitations
 
-The outcome was the published prompt label. I did not generate model responses or measure jailbreak success. A five-control pilot audit found one ambiguous prompt. The full sample did not receive manual review, so the subgroup analysis identifies a difference by source and leaves its cause open. The intervals describe test-sample uncertainty for these five sources and fitted probes. I selected the layer-21 probe for the subgroup analysis after comparing transfer scores.
+The outcome was the published prompt label. I did not generate model responses or measure jailbreak success. A five-control pilot audit found one ambiguous prompt. The full sample did not receive manual review, so the subgroup analysis identifies a difference by source and leaves its cause open. The intervals describe test-sample uncertainty for these five sources and fitted probes. I selected the layer-21 probe for the subgroup analysis after comparing transfer scores. Calibrated thresholds come from a single 80/20 split (seed 42); their intervals cover test-sample uncertainty, not variation across calibration splits.
 
 ## Appendix — superseded pilot
 
