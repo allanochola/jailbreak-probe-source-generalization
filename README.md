@@ -20,6 +20,16 @@ Four last-token comparisons on ACE and AdaPPA and the TF-IDF comparison on Trick
 
 [Full results](results/results_full_150.csv) · [Held-out predictions](results/held_out_predictions_full_150.csv) · [Sample manifest](data/subset_full_150_per_class_2048.csv)
 
+## Implications for safeguard validation
+
+**Hold out whole attack sources.** Four last-token probe comparisons scored 1.00 AUROC on familiar sources and 0.28–0.40 on held-out sources. Mixed-source evaluation alone would have missed these transfer failures.
+
+**Report worst-source performance.** The layer-21 mean-pooled probe reached 0.992 AUROC on Adaptive Attack, but its worst held-out source scored 0.790. Average performance can conceal weaknesses on individual sources.
+
+**Report detection rates at fixed false-positive rates.** AUROC measures ranking performance but does not establish operational usefulness. Thresholds should be set independently of the test data. Evaluations should report detection rates and realized false-positive rates on held-out sources.
+
+These results repeat a pattern from my earlier [bio-capability probing study](https://github.com/allanochola/bio-capability-probing): monitors that score near-perfectly on familiar data can fail on new data. Before a learned monitor's score counts as evidence of safeguard effectiveness, it should be evaluated on held-out sources at operationally relevant thresholds.
+
 ## Exploratory control-source analysis
 
 For the layer-21 mean-pooled probe, the DAN-minus-reference AUROC differences were within 0.007 in the three folds with DAN controls. WildJailbreak-sourced controls were harder to distinguish in four of five folds. Averaging equally across folds, AUROC was 0.833 against 111 WildJailbreak controls and 0.901 against 531 reference controls. The difference was −0.068 (95% interval −0.116 to −0.025, 5,000 matched-pair bootstrap draws stratified by control group within fold).
