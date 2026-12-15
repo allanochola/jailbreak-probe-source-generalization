@@ -1,0 +1,3 @@
+target_fpr,total_log_score_gain,adaptive_attack_gain,adaptive_attack_share,remaining_log_score_gain,remaining_hierarchical_wins,remaining_comparisons
+0.01,384.3616076069127,278.7047317663302,0.7251107453254334,105.65687584058242,3,4
+0.05,278.39150731705223,200.24769905141514,0.7193024707587746,78.14380826563712,3,4

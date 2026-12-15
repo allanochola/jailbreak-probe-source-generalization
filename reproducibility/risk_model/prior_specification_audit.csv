@@ -1,0 +1,7 @@
+historical_cell,mu_declaration_line,mu_prior_sd,specified_prior_sd,prior_matches,sampling_calls,retained_fit_implementation,source_sha256
+54,34,2.5,2.5,True,1,True,aecf20cda251df8240adfab01911fc7930d590a6a63ae0679d325a60cad65338
+55,51,2.5,2.5,True,1,True,dd3fd605c829f81623970ffee5bbbc9afc738f6d37a22922e4cc6c9f6a95672b
+57,334,2.5,2.5,True,1,False,c9596a3a65d1322cedb7baf4e52ae665a3ee348c4862c578acdbca214a3a2eb6
+59,162,2.0,2.5,False,0,False,36758a57251a63f932d65a45f92406287be84ad2ea6455b85651d62d424e2bf9
+62,93,2.5,2.5,True,1,True,8571eeaecc4a343ac1dbb825590efb98eea3579a975450863a8ffa948239e927
+66,267,2.5,2.5,True,1,True,a7b6a7d5ead793cddbd1136fba444cbbca04b660f019775d60bcd001720ba7f3

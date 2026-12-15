@@ -1,0 +1,10 @@
+
+
+# Research archives and local outputs
+reproduction_outputs/
+*.npz
+*.nc
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/

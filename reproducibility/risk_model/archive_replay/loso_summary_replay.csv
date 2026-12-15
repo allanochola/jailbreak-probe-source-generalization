@@ -1,0 +1,5 @@
+target_fpr,model,comparisons,mean_log_score,total_log_score,coverage_count,mean_interval_width,full_range_intervals
+0.01,hierarchical,5,-4.255612644688443,-21.278063223442217,4,147.4,4
+0.01,pooled,5,-81.12793416607096,-405.6396708303548,0,22.2,0
+0.05,hierarchical,5,-5.328074786809037,-26.640373934045183,4,146.2,4
+0.05,pooled,5,-61.00637625021949,-305.03188125109745,1,24.6,0

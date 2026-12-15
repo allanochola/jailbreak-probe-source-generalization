@@ -1,0 +1,6 @@
+filename,exact_bytes,equal_file_size,timestamp_normalized_exact,render_checked,page_count_match,render_exact,verified_equivalent
+figure1_mixture_uncertainty.pdf,False,True,True,False,,,True
+figure2_population_sensitivity.pdf,False,True,True,False,,,True
+figure3_variance_decomposition.pdf,False,True,True,False,,,True
+figure4_finite_k_variance.pdf,False,True,True,False,,,True
+figure5_exceedance_curves.pdf,False,True,True,False,,,True

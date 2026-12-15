@@ -1,0 +1,3 @@
+filename,original_rows,fresh_rows,exact_bytes,exact_values,numerical_match,discrepancy
+phase3_exceedance_curves.csv,5005,5005,True,True,True,
+phase3_final_summary.csv,1,1,True,True,True,

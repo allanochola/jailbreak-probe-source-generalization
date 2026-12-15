@@ -1,0 +1,9 @@
+check,passed
+tolerance_monotonicity,True
+multiplier_monotonicity,True
+structural_zeros,True
+pooled_lambda_invariance,True
+C1_Cinf_lambda_zero,True
+D1_Dinf_lambda_zero,True
+B_D1_lambda_zero,True
+fpr_probability_bounds,True

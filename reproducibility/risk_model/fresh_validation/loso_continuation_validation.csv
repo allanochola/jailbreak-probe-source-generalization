@@ -1,0 +1,9 @@
+filename,original_rows,fresh_rows,exact_bytes,exact_values,numerical_match,discrepancy
+phase2_dev006_model_scores.csv,20,20,True,True,True,
+phase2_dev006_quadrature.csv,10,10,True,True,True,
+phase2_dev006_predictive_pmf.csv,3020,3020,True,True,True,
+phase2_dev006_model_comparison.csv,10,10,True,True,True,
+phase2_dev006_aggregate_scores.csv,4,4,True,True,True,
+phase2_dev006_paired_summary.csv,2,2,True,True,True,
+phase2_dev006_score_sensitivity.csv,2,2,True,True,True,
+phase2_final_summary.csv,1,1,True,True,True,

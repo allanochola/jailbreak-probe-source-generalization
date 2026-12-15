@@ -1,0 +1,11 @@
+target_fpr,held_out,origin,n_training_sources,posterior_draws,divergences,max_rhat,min_bulk_ess,min_tail_ess,min_bfmi,diagnostics_pass,posterior_saved,posterior_file
+0.01,ACE,new_sampling,4,16000,0,1.00177,3081.538419,4530.737009,0.8892918809000501,True,True,phase2_dev006_fpr01_ace_posterior.nc
+0.01,AdaPPA,new_sampling,4,16000,0,1.001917,3498.181257,5422.570465,0.8617657561742986,True,True,phase2_dev006_fpr01_adappa_posterior.nc
+0.01,Adaptive Attack,reused_DEV003,4,16000,0,1.000603,3591.089779,3825.729186,0.8181505552012345,True,True,phase2_dev003_fpr01_tau2_posterior.nc
+0.01,AdvBench,new_sampling,4,16000,0,1.001972,3821.301356,5537.701306,0.9258973543457604,True,True,phase2_dev006_fpr01_advbench_posterior.nc
+0.01,AetherPrior/TrickLLM,new_sampling,4,16000,0,1.001438,3768.236394,5018.076551,0.8992980062886147,True,True,phase2_dev006_fpr01_aetherprior_trickllm_posterior.nc
+0.05,ACE,new_sampling,4,16000,0,1.001099,3032.570001,4221.771307,0.8574874891724252,True,True,phase2_dev006_fpr05_ace_posterior.nc
+0.05,AdaPPA,new_sampling,4,16000,0,1.001185,2762.006902,3914.157282,0.8554088784063576,True,True,phase2_dev006_fpr05_adappa_posterior.nc
+0.05,Adaptive Attack,reused_DEV003,4,16000,0,1.000628,2939.282703,3086.807841,0.7576694554660226,True,True,phase2_dev003_fpr05_tau2_posterior.nc
+0.05,AdvBench,new_sampling,4,16000,0,1.00124,3175.278136,4523.841341,0.8537195517524434,True,True,phase2_dev006_fpr05_advbench_posterior.nc
+0.05,AetherPrior/TrickLLM,new_sampling,4,16000,0,1.001226,3013.14554,4097.142723,0.8456645420664014,True,True,phase2_dev006_fpr05_aetherprior_trickllm_posterior.nc

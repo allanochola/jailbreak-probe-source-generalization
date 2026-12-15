@@ -1,0 +1,6 @@
+filename,same_dimensions,exact_bytes,pixel_exact,max_channel_difference,changed_pixels
+figure1_mixture_uncertainty.png,True,True,True,0,0
+figure2_population_sensitivity.png,True,True,True,0,0
+figure3_variance_decomposition.png,True,True,True,0,0
+figure4_finite_k_variance.png,True,True,True,0,0
+figure5_exceedance_curves.png,True,True,True,0,0

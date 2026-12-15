@@ -1,0 +1,3 @@
+target_fpr,total_comparisons,eligible_comparisons,substantial_discrepancies,discrepancy_proportion,median_miss_gap,maximum_miss_gap
+0.01,80,19,5,0.2631578947368421,0.06666666666666665,0.68
+0.05,80,19,9,0.47368421052631576,0.1333333333333333,0.7

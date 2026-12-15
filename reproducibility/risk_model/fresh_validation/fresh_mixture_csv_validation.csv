@@ -1,0 +1,7 @@
+filename,original_rows,fresh_rows,exact_bytes,exact_values,numerical_match,discrepancy
+phase3_miss_summary.csv,52,52,True,True,True,
+phase3_component_summary.csv,14,14,True,True,True,
+phase3_known_comparison.csv,2,2,True,True,True,
+phase3_known_mixture_summary.csv,12,12,True,True,True,
+phase3_miss_validation.csv,16,16,True,True,True,
+phase3_finite_k_variance.csv,32,32,True,True,True,

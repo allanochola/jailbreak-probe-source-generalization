@@ -1,0 +1,2 @@
+posterior_arrays_compared,posterior_arrays_exact,posterior_scalar_values,max_posterior_difference,common_csv_files,exact_csv_files,numerically_matching_csv_files,csv_mismatches,csv_files_not_regenerated,original_integrity,new_mcmc_fits
+64,64,2752000,0.0,45,42,42,3,22,True,0

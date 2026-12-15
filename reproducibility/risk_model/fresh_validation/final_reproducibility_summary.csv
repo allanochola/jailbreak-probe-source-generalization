@@ -1,0 +1,2 @@
+recorded_utc,reproduction_type,fresh_posterior_fits,posterior_arrays_exact,posterior_scalar_values,npz_archives,npz_arrays_exact,npz_scalar_values,csv_files_exact,png_figures_exact,pdf_figures_equivalent,original_artifacts,fresh_artifacts,missing_artifacts,extra_artifacts,original_integrity,additional_mcmc_fits,independent_empirical_replication,uninterrupted_notebook_execution
+2026-12-15T00:54:50.625982+00:00,staged_fresh_execution,16,64,2752000,9,104,13312000,67,5,5,102,102,0,0,True,0,False,False

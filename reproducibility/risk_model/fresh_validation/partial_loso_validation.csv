@@ -1,0 +1,4 @@
+filename,original_rows,fresh_rows,remaining_rows,exact_prefix_match,exact_row_subset_match
+phase2_dev006_model_scores.csv,20,16,4,True,True
+phase2_dev006_predictive_pmf.csv,3020,2416,604,True,True
+phase2_dev006_quadrature.csv,10,8,2,True,True

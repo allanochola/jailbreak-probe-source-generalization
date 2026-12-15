@@ -1,0 +1,58 @@
+filename,original_rows,fresh_rows,exact_bytes,exact_values,numerical_match,discrepancy
+exploratory_detector_comparison.csv,4,4,True,True,True,
+exploratory_detector_loso.csv,10,10,True,True,True,
+exploratory_detector_loso_summary.csv,2,2,True,True,True,
+phase1_detection_posteriors.csv,160,160,True,True,True,
+phase1_h2_all_comparisons.csv,160,160,True,True,True,
+phase1_h2_eligible_comparisons.csv,38,38,True,True,True,
+phase1_h2_summary.csv,2,2,True,True,True,
+phase1_method_summary.csv,16,16,True,True,True,
+phase2_dev003_fpr01_tau2_diagnostics.csv,10,10,True,True,True,
+phase2_dev003_fpr05_tau2_diagnostics.csv,10,10,True,True,True,
+phase2_dev003_sampling_summary.csv,2,2,True,True,True,
+phase2_dev003_tail_comparison.csv,6,6,True,True,True,
+phase2_dev003_tail_probabilities.csv,2,2,True,True,True,
+phase2_dev006_fpr01_ace_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr01_adappa_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr01_adaptive_attack_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr01_advbench_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr01_aetherprior_trickllm_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr05_ace_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr05_adappa_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr05_adaptive_attack_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr05_advbench_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_fpr05_aetherprior_trickllm_diagnostics.csv,10,10,True,True,True,
+phase2_dev006_model_scores.csv,20,16,False,False,False,"DataFrame are different
+
+DataFrame shape mismatch
+[left]:  (20, 26)
+[right]: (16, 26)"
+phase2_dev006_predictive_pmf.csv,3020,2416,False,False,False,"DataFrame are different
+
+DataFrame shape mismatch
+[left]:  (3020, 6)
+[right]: (2416, 6)"
+phase2_dev006_quadrature.csv,10,8,False,False,False,"DataFrame are different
+
+DataFrame shape mismatch
+[left]:  (10, 6)
+[right]: (8, 6)"
+phase2_dev006_sampling_summary.csv,10,10,True,True,True,
+phase2_fpr01_tau1_diagnostics.csv,12,12,True,True,True,
+phase2_fpr01_tau2_diagnostics.csv,12,12,True,True,True,
+phase2_fpr01_tau4_diagnostics.csv,12,12,True,True,True,
+phase2_fpr05_tau1_diagnostics.csv,12,12,True,True,True,
+phase2_fpr05_tau2_diagnostics.csv,12,12,True,True,True,
+phase2_fpr05_tau4_diagnostics.csv,12,12,True,True,True,
+phase2_grid_chain_diagnostics.csv,4,4,True,True,True,
+phase2_grid_convergence.csv,2,2,True,True,True,
+phase2_grid_crosscheck.csv,8,8,True,True,True,
+phase2_grid_parameter_mcse.csv,2,2,True,True,True,
+phase2_grid_quantile_mcse.csv,3,3,True,True,True,
+phase2_grid_validation_resolution.csv,1,1,True,True,True,
+phase2_hyperprior_sensitivity.csv,6,6,True,True,True,
+phase2_ppc_source_level.csv,38,38,True,True,True,
+phase2_ppc_summary.csv,96,96,True,True,True,
+phase2_primary_diagnostics.csv,12,12,True,True,True,
+phase2_primary_predictive.csv,2,2,True,True,True,
+phase2_tail_probabilities.csv,6,6,True,True,True,

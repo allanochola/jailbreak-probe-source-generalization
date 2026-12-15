@@ -1,0 +1,17 @@
+target_fpr,check,passed
+0.01,A_lambda_invariance,True
+0.01,C1_Cinf_lambda_zero,True
+0.01,D1_Dinf_lambda_zero,True
+0.01,D_lambda_zero_matches_B,True
+0.01,C1_lambda_one,True
+0.01,Cinf_lambda_one,True
+0.01,D1_lambda_one,True
+0.01,Dinf_lambda_one,True
+0.05,A_lambda_invariance,True
+0.05,C1_Cinf_lambda_zero,True
+0.05,D1_Dinf_lambda_zero,True
+0.05,D_lambda_zero_matches_B,True
+0.05,C1_lambda_one,True
+0.05,Cinf_lambda_one,True
+0.05,D1_lambda_one,True
+0.05,Dinf_lambda_one,True

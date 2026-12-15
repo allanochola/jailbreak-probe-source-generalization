@@ -1,0 +1,5 @@
+filename,original_rows,fresh_rows,exact_bytes,exact_values,numerical_match,discrepancy
+phase3_population_summary.csv,8,8,True,True,True,
+phase3_variance_decomposition.csv,4,4,True,True,True,
+phase3_population_quadrature.csv,4,4,True,True,True,
+phase3_population_comparison.csv,4,4,True,True,True,

@@ -1,0 +1,6 @@
+filename,original_rows,fresh_rows,exact_bytes,exact_values,numerical_match,discrepancy
+phase3_multiplier_table.csv,12,12,True,True,True,
+phase3_exceedance_probabilities.csv,1872,1872,True,True,True,
+phase3_fpr_summary.csv,12,12,True,True,True,
+phase3_operating_point_summary.csv,2,2,True,True,True,
+phase3_risk_validation.csv,8,8,True,True,True,

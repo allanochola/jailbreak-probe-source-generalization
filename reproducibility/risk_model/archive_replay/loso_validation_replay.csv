@@ -1,0 +1,8 @@
+check,passed
+hierarchical_wins,True
+hierarchical_coverage,True
+pooled_coverage,True
+hierarchical_full_range_intervals,True
+non_adaptive_below_median,True
+adaptive_outside_interval,True
+total_log_score_gain,True

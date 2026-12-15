@@ -1,0 +1,2 @@
+loso_comparisons,hierarchical_wins,pooled_wins,hierarchical_coverage,pooled_coverage,hierarchical_full_range_intervals,hierarchical_mean_interval_width,pooled_mean_interval_width,non_adaptive_below_median,non_adaptive_comparisons,adaptive_outside_interval,total_log_score_gain,loso_sampling_pass,loso_quadrature_pass,primary_grid_validation_pass
+10,8,2,8,1,8,146.8,23.4,8,8,2,662.7531149239649,True,True,True

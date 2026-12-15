@@ -1,0 +1,2 @@
+initial_simulation_pass,initial_max_difference,integrated_quantile_max_difference,tail_max_difference,grid_refinement_max_difference,outer_boundary_mass,original_tolerance,integrated_validation_pass
+False,0.010111750217222937,0.009158099393080266,0.005243275297065364,8.729683642627606e-12,1.4227108869906308e-10,0.01,True

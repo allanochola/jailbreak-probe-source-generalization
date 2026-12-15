@@ -1,0 +1,6 @@
+filename,original_bytes,fresh_bytes,exact_bytes,pdf_header_valid
+figure1_mixture_uncertainty.pdf,16795,16795,False,True
+figure2_population_sensitivity.pdf,16944,16944,False,True
+figure3_variance_decomposition.pdf,16853,16853,False,True
+figure4_finite_k_variance.pdf,16815,16815,False,True
+figure5_exceedance_curves.pdf,21777,21777,False,True
